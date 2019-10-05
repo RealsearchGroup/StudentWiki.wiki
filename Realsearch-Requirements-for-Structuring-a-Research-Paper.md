@@ -16,11 +16,13 @@ Go and look at the papers published in the prior year so you can get a sense of 
 >   * [Acknowledgements](#acknowledgements)
 >   * [References](#references)
 >* [General Principles](#general-principles)
-
+>* [Making Your Paper Shorter](#making-your-paper-shorter)
+>* [Formatting](#formatting)
 
 ## Paper Sections
 All full-length (e.g. 10 page) page conference papers and journal papers should have the following sections: 
->[Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#backgroundrelated-work), [Methodology](#research-methodology), [Technical Approach, Evaluation, Results](#empirical-studytrialvalidation), [Limitations/Threats to Validity](#limitationsthreats-to-validity),  [Conclusions and Future Work](#conclusions-and-future-work),  [Acknowledgements](#acknowledgements),  [References](#references)
+
+[Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#backgroundrelated-work), [Methodology](#research-methodology), [Technical Approach, Evaluation, Results](#empirical-studytrialvalidation), [Limitations/Threats to Validity](#limitationsthreats-to-validity),  [Conclusions and Future Work](#conclusions-and-future-work),  [Acknowledgements](#acknowledgements),  [References](#references)
 
 Shorter papers may omit some of these sections or combine them.
 If a section header is not in the required list, consider renaming it to be specific to the paper. That is "Developing a Test Plan" instead of "Methodology". Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
@@ -88,7 +90,7 @@ Other suggestions:
 * None of the aspects of your case study should be provided here. For example, if your case study was on Windows, this section should not mention Windows.
 * Per Runeson provides some good Empirical Study References.
 
-### Empirical study/trial/validation
+### Empirical study/trial/validation (Technical Approach, Evaluation, Results)
 
 * Specifically address goals/hypotheses from the introduction. Good to use a style that addresses the goals/hypotheses directly and systematically. The less you have to make your reader work, the better Here are three good examples of structuring a paper to address your goal/hypotheses directly. Particularly look at the use of the Goal/Question/Metric GQM Tech Report (https://www.cs.umd.edu/~mvz/handouts/gqm.pdf) paradigm in the J. Zheng paper:
   * Layman, L., Williams, L., Cunningham, L., Exploring Extreme Programming in Context: An Industrial Case Study , Agile Development Conference 2004, p. 32-41. [3] (https://collaboration.csc.ncsu.edu/laurie/Papers/ADC.pdf)
@@ -166,3 +168,23 @@ Other suggestions:
 * Use the Oxford comma for easier parsing. Use a semi-colon in a list where the things you are listing are long. Be gender neutral. (legacy: Rahul Pandita)
 * Take content out that could make a reviewer easily reject your paper.
 * Have a **complete** draft to Dr. Williams a few days before your assigned reading group and especially before the conference deadline.
+
+
+## Making your Paper Shorter
+When you have exceeded the page limit start removing using these criteria
+* Remove things that are not critical to the paper.
+* Look for paragraphs that have one word on the last line and try to delete that word or some other word. Remove from sections that exceed the length guidelines (e.g. Intro is longer than 1 page and some, Related Work goes beyond page three, etc.).
+* Eliminate non-essential references.
+* Abbreviate in the references (journal, conference) and don't include words like "18th Conference of ..." or "Proceedings of ..."
+
+
+## Formatting
+* Formatting will be different for each publication, so find and follow the formatting guidelines.
+* Sometimes captions go above tables and below figures (Table Above/Figure Below) and sometimes its reversed.
+* Always number figures, tables, and equations. The numbering is different for each element, so Table 1 and Figure 1 can both appear.
+* Tables/Figures must appear in the paper in the order in which they are referenced in the text. The text that says "see Table/Figure x" must appear in the text before the figure/table appears.
+* Tables/Figures should appear within one page of their first reference in the text.
+* Tables/Figures should be understandable in grayscale or black & white. You can not use color in submitted papers.
+* If you cite an open source software system, include the seminal publication describing the software if available. Additionally, provide a footnote which points to a download URL.
+* Avoid having one or two lines of a section appearing at the bottom of a column--just move the beginning of this section to the next column. A section/subsection header cannot appear at the end of a page or column. You'd need to move that to the next column/page.
+* Tables should not be split across columns or pages (but may span two columns to make the Table/Figure more readable).
