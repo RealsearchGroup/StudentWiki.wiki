@@ -5,7 +5,7 @@ Go and look at the papers published in the prior year so you can get a sense of 
 
 ## Paper Sections
 All full-length (e.g. 10 page) page conference papers and journal papers should have the following sections: 
->[Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#Background/Related Work), [Methodology](#Research Methodology), [Technical Approach](), [Evaluation](), [Results](), [Limitations or Threats to Validity](),  [Conclusions and Future Work](),  [Acknowledgements](),  [References]()
+>[Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#backgroundrelated-work), [Methodology](#research-methodology), [Technical Approach](), [Evaluation](), [Results](), [Limitations/Threats to Validity](#limitationsthreats-to-validity),  [Conclusions and Future Work](#conclusions-and-future-work),  [Acknowledgements](#acknowledgements),  [References](#references)
 
 Shorter papers may omit some of these sections or combine them.
 If a section header is not in the required list, consider renaming it to be specific to the paper. That is "Developing a Test Plan" instead of "Methodology". Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
@@ -82,5 +82,24 @@ Other suggestions:
 * The best reference for GQM is: V. R. Basili and H. D. Rombach, “The TAME project: Towards improvement-oriented software environments,” Software Engineering, IEEE Transactions on, vol. 14, no. 6, pp. 758–773, 1988. Read the tech report for understanding, cite this paper. [6] (https://www.cs.umd.edu/~basili/publications/journals/J35.pdf)
 * Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results.
 
+### Limitations/Threats to Validity
+* You **must** have at least one such section. You may have such a section in your research methodology section and another in your results section.
+* Don't be defensive, just state the facts.
+* Consider the limitations as the disclaimer for your paper.
+* Consider the variety of types of validity. Empirical Study References provides an overview of these validity types in this paper "Guidelines for conducting and reporting case study research in software engineering".
 
 
+### Conclusions and Future Work
+* The intro goes from a general problem to your specific research goal and hypotheses. The conclusion should go from specific to general.
+* Writing about the general problem should provide a convenient transition for future work.
+* Use the future work section to document your next ideas, and to provide a scope of your work.
+* The conclusion and future work section should only be 2-4 paragraphs.
+* For an experience report, you may sometimes replace the _conclusion_ section with a _summary_ or _lessons learned_ section.
+* Don't over claim (such as the generality or the impact) your results. Reviewers hate it when papers unjustifiably claim to have a tremendous impact and can be satisfied with a smaller but substantiated contribution.
+
+
+### Acknowledgements
+* Acknowledge the source of research funding.
+* Thank the Realsearch reading group for their extremely helpful suggestions.
+* Thank specific people who went above and beyond to help with the research.
+* If you have an NSF grant, you must put [verbatim]: "This work is supported in part by the National Science Foundation Grant No. [insert grant number]. Any opinions expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation."
