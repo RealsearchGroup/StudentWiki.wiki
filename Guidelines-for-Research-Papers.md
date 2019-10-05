@@ -5,7 +5,7 @@ Go and look at the papers published in the prior year so you can get a sense of 
 
 ## Paper Sections
 All full-length (e.g. 10 page) page conference papers and journal papers should have the following sections: 
->[Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background and/or Related Work](), [Methodology](), [Technical Approach](), [Evaluation](), [Results](), [Limitations or Threats to Validity](),  [Conclusions and Future Work](),  [Acknowledgements](),  [References]()
+>[Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#Background/Related Work), [Methodology](#Research Methodology), [Technical Approach](), [Evaluation](), [Results](), [Limitations or Threats to Validity](),  [Conclusions and Future Work](),  [Acknowledgements](),  [References]()
 
 Shorter papers may omit some of these sections or combine them.
 If a section header is not in the required list, consider renaming it to be specific to the paper. That is "Developing a Test Plan" instead of "Methodology". Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
@@ -16,21 +16,22 @@ If a section header is not in the required list, consider renaming it to be spec
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
 
+
 ### Abstract
 
 Include all of the following in 1-2 sentences for each, in the following order:
-* Problem/motivation statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
-* Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal] by [how to achieve goal]". The goal should be a bit above the halfway point.
-* Proposed approach for "solving" the problem.
-* What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
-* The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible).
+  * Problem/motivation statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
+  * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal] by [how to achieve goal]". The goal should be a bit above the halfway point.
+  * Proposed approach for "solving" the problem.
+  * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
+  * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible).
 
 Some additional guidelines:
-* Following the guidelines for writing a structured abstract can make the process very simple: [1] ([https://doi.org/10.1007/s10664-008-9075-7](https://doi.org/10.1007/s10664-008-9075-7))
-* Also, see Mary Shaw's "Writing Good Software Engineering Papers" for writing an abstract. [2] ([https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf](https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf))
-* Watch the length of your abstract, usually around 200 words but look at the provided template for the conference or journal. In cases where the abstract is 50-100 words, prioritize including the goal, what you did, and the results.
-* Many people people write the abstract last. It will generally write itself after the paper is done.
-* Abstract Questions: Use these questions to help formulate your abstract
+  * Following the guidelines for writing a structured abstract can make the process very simple: [1] ([https://doi.org/10.1007/s10664-008-9075-7](https://doi.org/10.1007/s10664-008-9075-7))
+  * Also, see Mary Shaw's "Writing Good Software Engineering Papers" for writing an abstract. [2] ([https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf](https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf))
+  * Watch the length of your abstract, usually around 200 words but look at the provided template for the conference or journal. In cases where the abstract is 50-100 words, prioritize including the goal, what you did, and the results.
+  * Many people people write the abstract last. It will generally write itself after the paper is done.
+  * Abstract Questions: Use these questions to help formulate your abstract
 
 
 ### Introduction
@@ -53,6 +54,33 @@ Other suggestions:
 * The reality is that getting your paper accepted is as much about salesmanship as technical excellence and novelty. The reviewer will formulate an opinion of your paper by reading the introduction. Sell your paper and your work in contributing to solving a compelling problem.
 
 
+### Background/Related Work
+* Background is general knowledge in the domain or definitions that may be necessary to understand your paper for someone fairly new to the specific domain. You can expect the reader to understand software engineering, in general.
+* Related work summarizes and/or compares to and contrast with other research results you are building upon. The background and related work should contain ***NO*** essential information about your research contribution that does not re-appear some place else in the paper. Pretend your reader will skip this section, because many of them will.
+* You may combine these two sections (background and related work) or keep them separate -- the more background required for your reader, the more you should consider two sections.
+* Combined, the background and related work should not exceed the third page. **Your new work should absolutely begin no later than on page four, and much better if it begins on page three.** (This rule is for the typical two-column, 10-12 page paper.)
+* You should explain why each of the paragraphs in the background/related work matters to your paper and how your paper is different from the prior work. You'd typically do put this/these senences at the end of each subsection (sometimes as the last sentence(s) of each paragraph.) This will also help you eliminate tangentially related work from your paper.
+* Unstated objective: you want to make the reviewers aware that you have read a certain paper.
+* Trick of the trade: Consider looking at the program and/or examination committee listing to make sure you cite their relevant work.
+* Define your terms. Consider putting definitions in footnotes (but don't have too many footnotes).
+* Ensure your related work is current. While the introductory work may have been done 10-15+ years ago, be sure to also document what has been published in the last year or two.
+* You might consider putting the related work after the results if you don't need the related work to explain what you did and if you are not building upon other work.
+
+
+### Research Methodology
+* Describe the methods you used, the research study environment, and the research subjects. Consider this as a cookbook for someone who is replicating what you did. Be as specific as possible given available space. Provide more information in a document such as a technical report if you have to provide too much information to enable replication.
+* You should _not_ provide any research results, observations, or description of what happened in your study in this section -- only the framework for carrying it out.
+* None of the aspects of your case study should be provided here. For example, if your case study was on Windows, this section should not mention Windows.
+* Per Runeson provides some good Empirical Study References.
+
+### Empirical study/trial/validation
+
+* Specifically address goals/hypotheses from the introduction. Good to use a style that addresses the goals/hypotheses directly and systematically. The less you have to make your reader work, the better Here are three good examples of structuring a paper to address your goal/hypotheses directly. Particularly look at the use of the Goal/Question/Metric GQM Tech Report (https://www.cs.umd.edu/~mvz/handouts/gqm.pdf) paradigm in the J. Zheng paper:
+  * Layman, L., Williams, L., Cunningham, L., Exploring Extreme Programming in Context: An Industrial Case Study , Agile Development Conference 2004, p. 32-41. [3] (https://collaboration.csc.ncsu.edu/laurie/Papers/ADC.pdf)
+  * Katira, N., Williams, L., Wiebe, E., Miller, C., Balik, S., Gehringer, E., On Understanding Compatibility of Student Pair Programmers, ACM Technical Symposium on Computer Science Education (SIGCSE) 2004, Norfolk, VA, pp. 7-11. [4] (https://collaboration.csc.ncsu.edu/laurie/Papers/Compatibility.pdf)
+  * Zheng, J., Williams, L., Snipes, W., Nagappan, N., Hudepohl, J., Vouk, M., On the Value of Static Analysis Tools for Fault Detection, IEEE Transactions on Software Engineering, Vol. 32, No., 4, pp. 240-253, April 2006. [5] (https://collaboration.csc.ncsu.edu/laurie/Papers/TSE-0197-0705-2.pdf)
+* The best reference for GQM is: V. R. Basili and H. D. Rombach, “The TAME project: Towards improvement-oriented software environments,” Software Engineering, IEEE Transactions on, vol. 14, no. 6, pp. 758–773, 1988. Read the tech report for understanding, cite this paper. [6] (https://www.cs.umd.edu/~basili/publications/journals/J35.pdf)
+* Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results.
 
 
 
