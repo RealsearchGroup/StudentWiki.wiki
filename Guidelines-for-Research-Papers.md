@@ -1,0 +1,4 @@
+From The Realsearch Wiki
+
+Below is a listing of the requirements for structuring a research paper that we have evolved in our group. The requirements provide information on what should be contained in the major sections of the paper and then some general principles. These requirements are aspects of a paper that are sure to get a comment from Dr. Williams or reading group if not followed properly. Also, following these requirements gives your paper a much higher chance of being accepted to a conference. Note that this page itself doesn't conform to the requirements it contains because it is an artifact developed for students by students (with the help of Dr. Williams).
+Go and look at the papers published in the prior year so you can get a sense of the papers that are accepted at the venue -- whether the titles are catchy or serious, the structure of the paper, etc.
