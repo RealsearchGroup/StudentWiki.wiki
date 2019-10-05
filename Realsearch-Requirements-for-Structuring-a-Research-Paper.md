@@ -103,3 +103,14 @@ Other suggestions:
 * Thank the Realsearch reading group for their extremely helpful suggestions.
 * Thank specific people who went above and beyond to help with the research.
 * If you have an NSF grant, you must put [verbatim]: "This work is supported in part by the National Science Foundation Grant No. [insert grant number]. Any opinions expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation."
+
+
+### References
+* Be sure to adhere to the formatting standards provided by the conference or journal.
+* Find a seminal reference on a topic (e.g. IEEE).
+* Never cite a reference list you did not read or even set your eyes upon.
+* Use the latest versions / editions of standards and books. However, if you do not have it, don't cite it. If you are using another work to justify/motivate your work, ensure that it is still appropriate and that situations have not changed. (e.g., don't cite a work done in 1980 that simulations are hard to code.)
+
+
+
+## General Principles
