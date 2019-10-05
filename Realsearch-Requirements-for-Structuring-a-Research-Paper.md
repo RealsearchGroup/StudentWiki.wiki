@@ -10,7 +10,7 @@ Go and look at the papers published in the prior year so you can get a sense of 
 >   * [Introduction](#Introduction)
 >   * [Background/Related Work](#backgroundrelated-work)
 >   * [Methodology](#research-methodology)
->   * [Technical Approach, Evaluation, Results](#empirical-studytrialvalidation)
+>   * [Empirical study/trial/validation (Technical Approach, Evaluation, Results)](#empirical-studytrialvalidation)
 >   * [Limitations/Threats to Validity](#limitationsthreats-to-validity)
 >   * [Conclusions and Future Work](#conclusions-and-future-work)
 >   * [Acknowledgements](#acknowledgements)
