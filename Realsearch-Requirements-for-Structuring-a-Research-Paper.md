@@ -35,13 +35,16 @@ If a section header is not in the required list, consider renaming it to be spec
 
 
 ### Abstract
+An abstract is a brief but sharp summary of the whole paper. The flow of the abstract is:
+Context -> Problem -> Goal -> Methodology -> Results -> Conclusion. 
 
 Include all of the following in 1-2 sentences for each, in the following order:
-  * Problem/motivation statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
+  * Motivation/problem statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
   * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal] by [how to achieve goal]". The goal should be a bit above the halfway point.
   * Proposed approach for "solving" the problem.
   * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
   * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible).
+
 
 Some additional guidelines:
   * Following the guidelines for writing a structured abstract can make the process very simple: [1] ([https://doi.org/10.1007/s10664-008-9075-7](https://doi.org/10.1007/s10664-008-9075-7))
