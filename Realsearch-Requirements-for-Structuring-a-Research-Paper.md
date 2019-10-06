@@ -166,6 +166,7 @@ Other suggestions:
 * Sentences should generally not exceed four physical lines. Paragraphs should contain more than two sentences but not many more than six sentences.
 * Avoid the use of parenthesis as the usage interrupts the flow of the sentence.
 * Use the Oxford comma for easier parsing. Use a semi-colon in a list where the things you are listing are long. Be gender neutral. (legacy: Rahul Pandita)
+* Always remember you cannot write a scientific paper in the same manner you talk; because it is scientific writing, each word you write matters. (legacy: Akond Rahman)
 * Take content out that could make a reviewer easily reject your paper.
 * Have a **complete** draft to Dr. Williams a few days before your assigned reading group and especially before the conference deadline.
 
