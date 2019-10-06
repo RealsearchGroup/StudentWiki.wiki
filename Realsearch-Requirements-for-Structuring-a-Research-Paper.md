@@ -47,7 +47,7 @@ Some additional guidelines:
   * Following the guidelines for writing a structured abstract can make the process very simple: [1] ([https://doi.org/10.1007/s10664-008-9075-7](https://doi.org/10.1007/s10664-008-9075-7))
   * Also, see Mary Shaw's "Writing Good Software Engineering Papers" for writing an abstract. [2] ([https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf](https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf))
   * Watch the length of your abstract, usually around 200 words but look at the provided template for the conference or journal. In cases where the abstract is 50-100 words, prioritize including the goal, what you did, and the results.
-  * Many people people write the abstract last. It will generally write itself after the paper is done.
+  * Many people write the abstract last. It will generally write itself after the paper is done.
   * Abstract Questions: Use these questions to help formulate your abstract
 
 
@@ -104,6 +104,7 @@ Other suggestions:
 * Don't be defensive, just state the facts.
 * Consider the limitations as the disclaimer for your paper.
 * Consider the variety of types of validity. Empirical Study References provides an overview of these validity types in this paper "Guidelines for conducting and reporting case study research in software engineering".
+* Consider organizing this section as following: construct validity, conclusion validity, internal validity, and external validity. What content will go to each subsection can be based on the criteria mentioned in ['Experimentation in Software Engineering' (book)](https://catalog.lib.ncsu.edu/catalog/NCSU2701762).
 
 
 ### Conclusions and Future Work
