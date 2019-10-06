@@ -8,7 +8,7 @@ This page has helpful guidance on different approaches to building a research po
 * Quad charts usually have a "big fluffy picture" in the top left or top right
 
 # General Guidance
-
+* Remember posters are a VISUAL medium. Pictures>words
 # Printing
 ## Department Printer
 * As of May 2019, posters were best printed if they were in a png format with 300 ppi (pixels per inch) or higher
