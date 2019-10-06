@@ -89,10 +89,11 @@ Other suggestions:
 * You should _not_ provide any research results, observations, or description of what happened in your study in this section -- only the framework for carrying it out.
 * None of the aspects of your case study should be provided here. For example, if your case study was on Windows, this section should not mention Windows.
 * Per Runeson provides some good Empirical Study References.
+* As with the subsequent sections, this section should be organized based on your goals/hypotheses/research questions.
 
 ### Empirical study/trial/validation (Technical Approach, Evaluation, Results)
 
-* Specifically address goals/hypotheses from the introduction. Good to use a style that addresses the goals/hypotheses directly and systematically. The less you have to make your reader work, the better Here are three good examples of structuring a paper to address your goal/hypotheses directly. Particularly look at the use of the Goal/Question/Metric GQM Tech Report (https://www.cs.umd.edu/~mvz/handouts/gqm.pdf) paradigm in the J. Zheng paper:
+* Specifically address goals/hypotheses/research questions from the introduction. Good to use a style that addresses the goals/hypotheses directly and systematically. The less you have to make your reader work, the better Here are three good examples of structuring a paper to address your goal/hypotheses/research questions directly. Particularly look at the use of the Goal/Question/Metric GQM Tech Report (https://www.cs.umd.edu/~mvz/handouts/gqm.pdf) paradigm in the J. Zheng paper:
   * Layman, L., Williams, L., Cunningham, L., Exploring Extreme Programming in Context: An Industrial Case Study , Agile Development Conference 2004, p. 32-41. [3] (https://collaboration.csc.ncsu.edu/laurie/Papers/ADC.pdf)
   * Katira, N., Williams, L., Wiebe, E., Miller, C., Balik, S., Gehringer, E., On Understanding Compatibility of Student Pair Programmers, ACM Technical Symposium on Computer Science Education (SIGCSE) 2004, Norfolk, VA, pp. 7-11. [4] (https://collaboration.csc.ncsu.edu/laurie/Papers/Compatibility.pdf)
   * Zheng, J., Williams, L., Snipes, W., Nagappan, N., Hudepohl, J., Vouk, M., On the Value of Static Analysis Tools for Fault Detection, IEEE Transactions on Software Engineering, Vol. 32, No., 4, pp. 240-253, April 2006. [5] (https://collaboration.csc.ncsu.edu/laurie/Papers/TSE-0197-0705-2.pdf)
