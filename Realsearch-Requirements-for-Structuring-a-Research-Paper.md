@@ -53,7 +53,6 @@ Some additional guidelines:
   * Also, see Mary Shaw's "Writing Good Software Engineering Papers" for writing an abstract. [2] ([https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf](https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf))
   * Watch the length of your abstract, usually around 200 words but look at the provided template for the conference or journal. In cases where the abstract is 50-100 words, prioritize including the goal, what you did, and the results.
   * Many people write the abstract last. It will generally write itself after the paper is done.
-  * Abstract Questions: Use these questions to help formulate your abstract
 
 
 ### Introduction
