@@ -67,7 +67,7 @@ Include all of the following:
 * Finish with a short paragraph on the remaining structure of the paper (e.g. "In Section 2, we provide . . ."). You can skip this short paragraph for a short (2-4 page) paper.
 
 Other suggestions:
-* NOTE: You only need to have "In Section 2, we provide..." in the Introduction. You do not need to put this prose at the beginning of every Section.
+* NOTE: You only need to have "In Section 2, we provide..." in the last paragraph of the Introduction. You do not need to put this prose at the beginning of every Section.
 * After the reader has read the introduction, he or she should completely understand (at a high level) what is to come in the paper.
 * The introduction should be about two columns.
 * After you are done writing your introduction, go back and look at it to see if you feel the intro is compelling. If you were a reader (or a reviewer) does this introduction make you want to read this paper?
