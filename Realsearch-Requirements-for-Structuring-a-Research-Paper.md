@@ -72,6 +72,7 @@ Other suggestions:
 * After you are done writing your introduction, go back and look at it to see if you feel the intro is compelling. If you were a reader (or a reviewer) does this introduction make you want to read this paper?
 * Consider writing the introduction after writing the majority of your paper, but at the very least revise the introduction and abstract after making changes to the body of the paper.
 * The reality is that getting your paper accepted is as much about salesmanship as technical excellence and novelty. The reviewer will formulate an opinion of your paper by reading the introduction. Sell your paper and your work in contributing to solving a compelling problem.
+* Make the novelty clear in the introduction (how you do this varies based on your study and area of research).
 
 
 ### Background/Related Work
@@ -79,13 +80,16 @@ Other suggestions:
 * Related work summarizes and/or compares to and contrast with other research results you are building upon. The background and related work should contain ***NO*** essential information about your research contribution that does not re-appear some place else in the paper. Pretend your reader will skip this section, because many of them will.
 * You may combine these two sections (background and related work) or keep them separate -- the more background required for your reader, the more you should consider two sections.
 * Combined, the background and related work should not exceed the third page. **Your new work should absolutely begin no later than on page four, and much better if it begins on page three.** (This rule is for the typical two-column, 10-12 page paper.)
-* You should explain why each of the paragraphs in the background/related work matters to your paper and how your paper is different from the prior work. You'd typically do put this/these senences at the end of each subsection (sometimes as the last sentence(s) of each paragraph.) This will also help you eliminate tangentially related work from your paper.
+* You should explain why each of the paragraphs in the background/related work matters to your paper and how your paper is different from the prior work. You'd typically do put this/these sentence(s) at the end of each subsection (sometimes as the last sentence(s) of each paragraph). This will also help you eliminate tangentially related work from your paper.
 * Unstated objective: you want to make the reviewers aware that you have read a certain paper.
 * Trick of the trade: Consider looking at the program and/or examination committee listing to make sure you cite their relevant work.
 * Define your terms. Consider putting definitions in footnotes (but don't have too many footnotes).
 * Ensure your related work is current. While the introductory work may have been done 10-15+ years ago, be sure to also document what has been published in the last year or two.
-* You might consider putting the related work after the results if you don't need the related work to explain what you did and if you are not building upon other work.
+* You might consider putting the related work after the results if you don't need the related work to explain what you did and if you are not building upon other work. This may also be helpful if related work can be used to help explain your results in the discussion/conclusion.
+* You may consider splitting this into two sections, one called containing information necessary to understand the methodology, and a separate section for "Related Work" that is comparable to your paper, but not necessary to understand it. If the information in a section is crucial to understanding the paper, the section should not be labeled "Background". "Preliminaries" or another title would be better.
 
+### Ethical Considerations
+Ethical Considerations (e.g. IRB Approval, whether fair payments were made to subjects, vulnerability disclosure practices) should be highlighted. Possibly in a separate section
 
 ### Research Methodology
 * Describe the methods you used, the research study environment, and the research subjects. Consider this as a cookbook for someone who is replicating what you did. Be as specific as possible given available space. Provide more information in a document such as a technical report if you have to provide too much information to enable replication.
@@ -102,17 +106,22 @@ Other suggestions:
   * Zheng, J., Williams, L., Snipes, W., Nagappan, N., Hudepohl, J., Vouk, M., On the Value of Static Analysis Tools for Fault Detection, IEEE Transactions on Software Engineering, Vol. 32, No., 4, pp. 240-253, April 2006. [5] (https://collaboration.csc.ncsu.edu/laurie/Papers/TSE-0197-0705-2.pdf)
 * The best reference for GQM is: V. R. Basili and H. D. Rombach, “The TAME project: Towards improvement-oriented software environments,” Software Engineering, IEEE Transactions on, vol. 14, no. 6, pp. 758–773, 1988. Read the tech report for understanding, cite this paper. [6] (https://www.cs.umd.edu/~basili/publications/journals/J35.pdf)
 * Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results.
+* Make sure reproducibility is clear
+* If performing a survey or other study involving human participants, collect appropriate demographic data and include it in the Technical Approach, Evaluation, or similar to the extent possible while maintaining participants' privacy.
 
 ### Limitations/Threats to Validity
-* You **must** have at least one such section. You may have such a section in your research methodology section and another in your results section.
+* You **must** have at least one such section. This is usually a separate section near the end of the paper, but if the limitations are particularly likely to be noticed by reviewers then they should be discussed earlier such as in a sub-section of your research methodology section with additional information in your results section. 
 * Don't be defensive, just state the facts.
 * Consider the limitations as the disclaimer for your paper.
 * Consider the variety of types of validity. Empirical Study References provides an overview of these validity types in this paper "Guidelines for conducting and reporting case study research in software engineering".
 * Consider organizing this section as following: construct validity, conclusion validity, internal validity, and external validity. What content will go to each subsection can be based on the criteria mentioned in ['Experimentation in Software Engineering' (book)](https://catalog.lib.ncsu.edu/catalog/NCSU2701762).
+* Mention steps that you took to mitigate threats to validity (even if the mitigation seems to completely meets the threat). This shows that you have thought about the study design.
 
 
-### Conclusions and Future Work
+### Discussion/Conclusions and Future Work
+* Discussion may be a separate section from the Conclusion. In this case, the Conclusion is generally short (2-3 paragraphs at most).
 * The intro goes from a general problem to your specific research goal and hypotheses. The conclusion should go from specific to general.
+* Include your contributions, but this section should NOT simply be a word-for-word reiteration of the introduction.
 * Writing about the general problem should provide a convenient transition for future work.
 * Use the future work section to document your next ideas, and to provide a scope of your work.
 * The conclusion and future work section should only be 2-4 paragraphs.
@@ -148,17 +157,18 @@ Other suggestions:
 * Be gentle about criticism in your paper. Assume the person you want to criticize is a reviewer of your paper (he or she quite likely could be!) It's better to say "We build upon the work of . . . " than to imply they didn't do a good job.
 * You cannot have a Section x.1 without a Section x.2 (e.g. 4.1 without a 4.2).
 * The word data is the plural form of datum. Therefore, "These data are...", "The data show..." (legacy: Michael Gegick)
-* Spell out the numbers one through nine. All other numbers can be written numerically. However, if a sentence has a number greater than 9 then that has to be written numerically than all numbers in that sentence (less that ten) are written numerically.
+* Spell out the numbers one through nine. All other numbers can be written numerically. However, if a sentence has a number greater than 9 then that has to be written numerically then all numbers in that sentence (less that ten) are written numerically.
 * Use specific numbers when possible (industrial partner/sponsor may limit what you can say). Don't say "we examined over 200 files" instead say exactly how many. Don't say "many" or "most" or "several" ... say the number or percentage of occurrence.
 * Include the experimental/alternative hypothesis and be sure to include the null hypothesis, too, even though you think it is obvious.
 * Never use the word "prove" in an empirical paper. We cannot *prove* anything with the empirical method that we typically use.
 * Do not use words interchangeably. Example, do not say static analysis "alerts" then later write static analysis "warnings." Stick with one or the other. In the related work section, use the terminology from your paper even if the author you are citing uses another word.
 * Avoid subjective attributes, such as "easy". You really cannot measure ease or other subjective concepts. "False positive" and "false negative" are more clear than "Type I" and "Type II" ... and we are striving for clarity.
 * Do not say "...in an ideal setting." No ideal setting ever exists, so do not compare to it.
-* Avoid anthropomorphisms - Attribution of human motivation, characteristics, or behavior to inanimate objects, animals, or natural phenomena.
+* Avoid anthropomorphisms - Attribution of human motivation, characteristics, or behavior to inanimate objects, animals, or natural phenomena. E.g. statistical analyses do not do anything of their own accord. They must be applied by a researcher
 * Do not say "obviously" or "clearly" or "simply" which are insulting to the reader for whom what you are saying is not obvious or clear or simple. Obviously.
 * Do not use phrases like "in order to" and "based on." They're just filler.
-* Do not say you "attempt to" or "try to" or "plan to." "Do, or do not. There is no 'try.'" -- Jedi Master Yoda You cannot take a figure or a table from someone else's paper and put it in your paper -- this is a copyright infringement. You can take their figure or table and adapt it and put "adapted from [x]" in the caption. You cannot even copy your own figures from another paper since you have relinquished the copyright to your own figure.
+* Do not say you "attempt to" or "try to" or "plan to." "Do, or do not. There is no 'try.'" -- Jedi Master Yoda 
+* You cannot take a figure or a table from someone else's paper and put it in your paper -- this is a copyright infringement. You can take their figure or table and adapt it and put "adapted from [x]" in the caption. You cannot even copy your own figures from another paper since you have relinquished the copyright to your own figure.
 * It's not *nice* to make the reader go to a different source to read something so they can understand your paper (i.e. the paper should be self-contained).
 * For reference: e.g. means "for example" and i.e. means "that is". Neither one of these needs to be followed by a comma.
 * Don't have too many footnotes.
