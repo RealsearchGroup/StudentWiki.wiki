@@ -2,6 +2,7 @@
 * Don't start sentences with "This is", "It is", "There are".
 * Do not use contractions or colloquialisms.
 * Avoid the use of passive verbs (Microsoft Word will point these out to you.) Passive Voice ([https://writingcenter.unc.edu/handouts/passive-voice/](https://writingcenter.unc.edu/handouts/passive-voice/)) . The zombie test: If you can insert 'by zombies' after the verb, you have the passive voice.(legacy: Pat Morrison)
+* For general verb tense beyond passive voice (i.e. past vs present tense), be consistent within a section. Look at any possible venue-specific requirements and other papers submitted to the same venue for any additional guidance.
 * Do not use emotional/unscientific words, such as extremely or dramatically or hopefully or believe. Avoid adverbs in general that end in "-ly". Even avoid using the word "very" or "extremely" (legacy: Mark Sherriff).
 * Use parallel structure in your sentence structure and your organization. For example, if you are talking about three things, always talk about them in the same order (legacy: Sarah Heckman).
 * When you are done with your paper, go back and ask yourself, "What is my point?" Go back through the paper and see if you think an objective person who hasn't spent the last four months on the paper will "get it." (legacy: Lucas Layman)
