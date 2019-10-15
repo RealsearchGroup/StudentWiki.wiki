@@ -16,8 +16,5 @@ Go and look at the papers published in the prior year so you can get a sense of 
 >   * [Acknowledgements](Paper-Sections#acknowledgements)
 >   * [References](Paper-Sections#references)
 >* [General Principles](General-Principles)
->* [Making Your Paper Shorter](Formatting-&-Shortening-Papers#making-your-paper-shorter)
 >* [Formatting](Formatting-&-Shortening-Papers#formatting)
-
-
-
+>* [Making Your Paper Shorter](Formatting-&-Shortening-Papers#making-your-paper-shorter)
