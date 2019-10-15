@@ -1,8 +1,10 @@
-* [Realsearch Requirements for Structuring a Research Paper](Realsearch-Requirements-for-Structuring-a-Research-Paper)
-  * [Paper Sections](Paper-Sections)
-  * [General Principles](General-Principles)
+* Writing
+  * [Realsearch Requirements for Structuring a Research Paper](Realsearch-Requirements-for-Structuring-a-Research-Paper)
+    * [Paper Sections](Paper-Sections)
+    * [General Principles](General-Principles)
+    * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
 * Posters & Presentations
   * [Poster Guidelines](Poster-Guidelines)
   * [Slide Templates, etc](Slide-templates-and-other-stuff)
-* Research Tools 
+* Tools 
   * [Tag Clouds](Tag-Clouds)
