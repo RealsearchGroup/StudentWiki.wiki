@@ -62,7 +62,7 @@ Other suggestions:
 * After you are done writing your introduction, go back and look at it to see if you feel the intro is compelling. If you were a reader (or a reviewer) does this introduction make you want to read this paper?
 * Consider writing the introduction after writing the majority of your paper, but at the very least revise the introduction and abstract after making changes to the body of the paper.
 * The reality is that getting your paper accepted is as much about salesmanship as technical excellence and novelty. The reviewer will formulate an opinion of your paper by reading the introduction. Sell your paper and your work in contributing to solving a compelling problem.
-* **Make the novelty clear in the introduction **(how you do this varies based on your study and area of research).
+* **Make the novelty of your research clear in the introduction** (how you do this varies based on your study and area of research).
 
 ## Background/Related Work
 * Background is general knowledge in the domain or definitions that may be necessary to understand your paper for someone fairly new to the specific domain. You can expect the reader to understand software engineering, in general.
