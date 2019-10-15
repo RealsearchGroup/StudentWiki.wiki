@@ -1,4 +1,5 @@
 # Formatting
+## General
 * Formatting will be different for each publication, so find and follow the formatting guidelines.
 * Sometimes captions go above tables and below figures (Table Above/Figure Below) and sometimes its reversed.
 * Always number figures, tables, and equations. The numbering is different for each element, so Table 1 and Figure 1 can both appear.
@@ -8,6 +9,9 @@
 * If you cite an open source software system, include the seminal publication describing the software if available. Additionally, provide a footnote which points to a download URL.
 * Avoid having one or two lines of a section appearing at the bottom of a column--just move the beginning of this section to the next column. A section/subsection header cannot appear at the end of a page or column. You'd need to move that to the next column/page.
 * Tables should not be split across columns or pages (but may span two columns to make the Table/Figure more readable).
+
+## Figures 
+* Ensure your figures are able to be edited by other authors of the paper (e.g. they are a tikz diagram in the paper itself, which is shared on overleaf).
 
 # Making your Paper Shorter
 When you have exceeded the page limit start removing using these criteria
