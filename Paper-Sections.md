@@ -5,16 +5,17 @@ All full-length (e.g. 10 page) page conference papers and journal papers should 
 Shorter papers may omit some of these sections or combine them.
 If a section header is not in the required list, consider renaming it to be specific to the paper. That is "Developing a Test Plan" instead of "Methodology". Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
 
-> * [Title](Paper-Sections#Title)
-> * [Abstract](Paper-Sections#Abstract)
-> * [Introduction](Paper-Sections#Introduction)
-> * [Background/Related Work](Paper-Sections#backgroundrelated-work)
-> * [Methodology](Paper-Sections#research-methodology)
-> * [Empirical study/trial/validation (Technical Approach, Evaluation, Results)](Paper-Sections#empirical-studytrialvalidation-technical-approach-evaluation-results)
-> * [Limitations/Threats to Validity](Paper-Sections#limitationsthreats-to-validity)
-> * [Conclusions and Future Work](Paper-Sections#conclusions-and-future-work)
-> * [Acknowledgements](Paper-Sections#acknowledgements)
-> * [References](Paper-Sections#references)
+> * [Title](#Title)
+> * [Abstract](#Abstract)
+> * [Introduction](#Introduction)
+> * [Background/Related Work](#backgroundrelated-work)
+> * [Ethical Considerations](#Ethical-Considerations
+> * [Methodology](#research-methodology)
+> * [Empirical study/trial/validation (Technical Approach, Evaluation, Results)](#empirical-studytrialvalidation-technical-approach-evaluation-results)
+> * [Limitations/Threats to Validity](#limitationsthreats-to-validity)
+> * [Conclusions and Future Work](#discussionconclusions-and-future-work)
+> * [Acknowledgements](#acknowledgements)
+> * [References](#references)
 
 ## Title
 * Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract.
