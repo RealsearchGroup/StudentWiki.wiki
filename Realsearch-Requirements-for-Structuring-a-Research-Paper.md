@@ -32,6 +32,8 @@ If a section header is not in the required list, consider renaming it to be spec
 * Look at your goal statement for inspiration/hints for the title.
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
+* Try to not write a generic title. Be as specific in possible. Try to use keywords that might attract the attention of the most qualified reviewers for your paper. E.g. "requirements engineering" or "normative multi-agent systems".
+
 
 
 ### Abstract
@@ -59,7 +61,6 @@ Include all of the following:
 * **Think about who your audience is** and write the paper (and this introduction!) to them.
 * Consider starting with a interesting/compelling/non-obvious statement that your audience would agree with. Problem statement (1 paragraph _maximum_). Try to tie to a real world challenge, possibly even a specific event. The problem statement would have references substantiating the need for the work. This paragraph may change to be aligned to the specific conference you are submitting to. Make the technical challenges explicit.
 * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To reduce defects that escape from the field . . . using singular value decomposition." Once you state your goal, make sure every time you express your goal you use the exact same wording, verbatim. The goal statement can be a macro in LaTex.
-* NOTE: if you are writing an experience paper, you may not have a research objective.
 * Proposed approach for "solving" the problem (2-3 paragraphs). Include high level research questions (as a bulleted list) to be solved. Consider these research questions in light of the goal-question-metric methodology. (See links for GQM references below in the Empirical study/trial/validation.) Tie the research questions to the problem statement. [The research questions can be a macro in LaTex.]
 * What you did to try out/validate your suggested approach (1 paragraph) including an overview of your evaluation methodology and criteria.
 * Provide the contribution of your paper. This is not a summary of your results but a higher level abstraction of the novel contribution of the work that you could have, in theory, written before you performed the actual work. Consider using a bulleted list.
