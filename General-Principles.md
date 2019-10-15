@@ -3,7 +3,7 @@
 * Do not use contractions or colloquialisms.
 * Avoid the use of passive verbs (Microsoft Word will point these out to you.) Passive Voice ([https://writingcenter.unc.edu/handouts/passive-voice/](https://writingcenter.unc.edu/handouts/passive-voice/)) . The zombie test: If you can insert 'by zombies' after the verb, you have the passive voice. E.g. this study was performed {_by zombies_} in an iterative manner (legacy: Pat Morrison)
 * For general verb tense beyond passive voice (i.e. past vs present tense), be consistent within a section. Look at any possible venue-specific requirements and other papers submitted to the same venue for any additional guidance.
-* 
+* Be consistent in whether an entity is singular or plural (e.g. user vs users) within a sentence. This includes subject-verb agreement
 * Do not use emotional/unscientific words, such as extremely or dramatically or hopefully or believe. Avoid adverbs in general that end in "-ly". Even avoid using the word "very" or "extremely" (legacy: Mark Sherriff).
 * Use parallel structure in your sentence structure and your organization. For example, if you are talking about three things, always talk about them in the same order (legacy: Sarah Heckman).
 * When you are done with your paper, go back and ask yourself, "What is my point?" Go back through the paper and see if you think an objective person who hasn't spent the last four months on the paper will "get it." (legacy: Lucas Layman)
@@ -19,7 +19,7 @@
 * Do not use words interchangeably. Example, do not say static analysis "alerts" then later write static analysis "warnings." Stick with one or the other. In the related work section, use the terminology from your paper even if the author you are citing uses another word.
 * Avoid subjective attributes, such as "easy". You really cannot measure ease or other subjective concepts. "False positive" and "false negative" are more clear than "Type I" and "Type II" ... and we are striving for clarity.
 * Do not say "...in an ideal setting." No ideal setting ever exists, so do not compare to it.
-* Avoid anthropomorphisms - Attribution of human motivation, characteristics, or behavior to inanimate objects, animals, or natural phenomena. E.g. statistical analyses do not do anything of their own accord. They must be applied by a researcher
+* Avoid anthropomorphisms - Attribution of human motivation, characteristics, or behavior to inanimate objects, animals, or natural phenomena. E.g. your computer was not "happy" today.
 * Do not say "obviously" or "clearly" or "simply" which are insulting to the reader for whom what you are saying is not obvious or clear or simple. Obviously.
 * Do not use phrases like "in order to" and "based on." They're just filler.
 * Do not say you "attempt to" or "try to" or "plan to." "Do, or do not. There is no 'try.'" -- Jedi Master Yoda 
