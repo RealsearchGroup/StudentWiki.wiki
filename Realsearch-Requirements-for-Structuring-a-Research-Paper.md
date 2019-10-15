@@ -141,6 +141,8 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 * Find a seminal reference on a topic (e.g. IEEE).
 * Never cite a reference list you did not read or even set your eyes upon.
 * Use the latest versions / editions of standards and books. However, if you do not have it, don't cite it. If you are using another work to justify/motivate your work, ensure that it is still appropriate and that situations have not changed. (e.g., don't cite a work done in 1980 that simulations are hard to code.)
+* Be aware of the number/percentage of your references that come from "minor" venues (e.g. workshops) as compared to "major" venues (e.g. ICSE, major journals).
+* Be aware of of criticism that has arisen over previous work, especially if the authors of the original work have 
 
 
 
@@ -180,7 +182,8 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 * Don't use more than two "and"s in the same sentence. (legacy Maria Riaz)
 * Sentences should generally not exceed four physical lines. Paragraphs should contain more than two sentences but not many more than six sentences.
 * Avoid the use of parenthesis as the usage interrupts the flow of the sentence.
-* Use the Oxford comma for easier parsing. Use a semi-colon in a list where the things you are listing are long. Be gender neutral. (legacy: Rahul Pandita)
+* Use the Oxford comma for easier parsing. Use a semi-colon in a list where the things you are listing are long.  (legacy: Rahul Pandita)
+* Be gender neutral. (legacy: Rahul Pandita)
 * Always remember you cannot write a scientific paper in the same manner you talk; because it is scientific writing, each word you write matters. (legacy: Akond Rahman)
 * Take content out that could make a reviewer easily reject your paper.
 * Have a **complete** draft to Dr. Williams a few days before your assigned reading group and especially before the conference deadline.
@@ -191,7 +194,7 @@ When you have exceeded the page limit start removing using these criteria
 * Remove things that are not critical to the paper.
 * Look for paragraphs that have one word on the last line and try to delete that word or some other word. Remove from sections that exceed the length guidelines (e.g. Intro is longer than 1 page and some, Related Work goes beyond page three, etc.).
 * Eliminate non-essential references.
-* Abbreviate in the references (journal, conference) and don't include words like "18th Conference of ..." or "Proceedings of ..."
+* Abbreviate in the references (e.g. FSE, TSE, "Proceedings" vs "Proc"), possibly drop location of the conferenc, don't include words like "18th Conference of ...".
 
 
 ## Formatting
