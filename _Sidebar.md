@@ -1,11 +1,13 @@
-* Writing
-  * [Realsearch Requirements for Structuring a Research Paper](Realsearch-Requirements-for-Structuring-a-Research-Paper)
-    * [Paper Sections](Paper-Sections)
-    * [General Principles](General-Principles)
-    * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
-  * [Working with LaTeX and Overleaf](Working-with-LaTeX-and-Overleaf)
-* Posters & Presentations
+#### Writing
+* [Realsearch Requirements for Structuring a Research Paper](Realsearch-Requirements-for-Structuring-a-Research-Paper)
+  * [Paper Sections](Paper-Sections)
+  * [General Principles](General-Principles)
+  * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
+* [Working with LaTeX and Overleaf](Working-with-LaTeX-and-Overleaf)
+
+#### Posters & Presentations
   * [Poster Guidelines](Poster-Guidelines)
   * [Slide Templates, etc](Slide-templates-and-other-stuff)
-* Tools 
+
+#### Tools 
   * [Tag Clouds](Tag-Clouds)
