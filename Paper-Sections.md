@@ -88,14 +88,14 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 * As with the subsequent sections, this section should be organized based on your goals/hypotheses/research questions.
 
 ## Empirical study/trial/validation (Technical Approach, Evaluation, Results)
-
+* How the Methodology, Technical Approach, Evaluation, and Results sections are organized may vary based on the goals of your study. For example, a short survey-based study may only have sections for Methodology, Technical Approach, and Results. For some papers "Study Design" may be used as a section or sub-section heading.
 * Specifically address goals/hypotheses/research questions from the introduction. Good to use a style that addresses the goals/hypotheses directly and systematically. The less you have to make your reader work, the better Here are three good examples of structuring a paper to address your goal/hypotheses/research questions directly. Particularly look at the use of the Goal/Question/Metric GQM Tech Report (https://www.cs.umd.edu/~mvz/handouts/gqm.pdf) paradigm in the J. Zheng paper:
   * Layman, L., Williams, L., Cunningham, L., Exploring Extreme Programming in Context: An Industrial Case Study , Agile Development Conference 2004, p. 32-41. [3] (https://collaboration.csc.ncsu.edu/laurie/Papers/ADC.pdf)
   * Katira, N., Williams, L., Wiebe, E., Miller, C., Balik, S., Gehringer, E., On Understanding Compatibility of Student Pair Programmers, ACM Technical Symposium on Computer Science Education (SIGCSE) 2004, Norfolk, VA, pp. 7-11. [4] (https://collaboration.csc.ncsu.edu/laurie/Papers/Compatibility.pdf)
   * Zheng, J., Williams, L., Snipes, W., Nagappan, N., Hudepohl, J., Vouk, M., On the Value of Static Analysis Tools for Fault Detection, IEEE Transactions on Software Engineering, Vol. 32, No., 4, pp. 240-253, April 2006. [5] (https://collaboration.csc.ncsu.edu/laurie/Papers/TSE-0197-0705-2.pdf)
 * The best reference for GQM is: V. R. Basili and H. D. Rombach, “The TAME project: Towards improvement-oriented software environments,” Software Engineering, IEEE Transactions on, vol. 14, no. 6, pp. 758–773, 1988. Read the tech report for understanding, cite this paper. [6] (https://www.cs.umd.edu/~basili/publications/journals/J35.pdf)
 * Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results.
-* Make sure reproducibility is clear
+* Make sure reproducibility is clear. Make sure reproducibility is clear. Make sure reproducibility is clear.
 * If performing a survey or other study involving human participants, collect appropriate demographic data and include it in the Technical Approach, Evaluation, or similar to the extent possible while maintaining participants' privacy.
 
 ## Limitations/Threats to Validity
