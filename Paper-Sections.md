@@ -18,11 +18,11 @@ If a section header is not in the required list, consider renaming it to be spec
 > * [References](#references)
 
 ## Title
-* Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract.
+* Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract. 
+* Be specific. Use keywords that might attract the attention of the most qualified reviewers for your paper. E.g. "requirements engineering" (at ICSE, not RE) or "multi-agent systems" (at most of the venues we submit papers to).
 * Look at your goal statement for inspiration/hints for the title.
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
-* Try to not write a generic title. Be as specific in possible. Try to use keywords that might attract the attention of the most qualified reviewers for your paper. E.g. "requirements engineering" or "normative multi-agent systems".
 
 
 
