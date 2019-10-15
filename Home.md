@@ -1,6 +1,6 @@
 Welcome to the Student Wiki!
 
-Current pages are listed on the right. A few useful (external) links are below
+Current pages are listed on the right. A few useful (mostly external) links are below
 
 ## NCSU IRB
 For information about the IRB process, see the NCSU IRB site: [https://research.ncsu.edu/sparcs/compliance/irb/](https://research.ncsu.edu/sparcs/compliance/irb/)
