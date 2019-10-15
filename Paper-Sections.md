@@ -52,7 +52,6 @@ Other suggestions:
 * The reality is that getting your paper accepted is as much about salesmanship as technical excellence and novelty. The reviewer will formulate an opinion of your paper by reading the introduction. Sell your paper and your work in contributing to solving a compelling problem.
 * Make the novelty clear in the introduction (how you do this varies based on your study and area of research).
 
-
 ## Background/Related Work
 * Background is general knowledge in the domain or definitions that may be necessary to understand your paper for someone fairly new to the specific domain. You can expect the reader to understand software engineering, in general.
 * Related work summarizes and/or compares to and contrast with other research results you are building upon. The background and related work should contain ***NO*** essential information about your research contribution that does not re-appear some place else in the paper. Pretend your reader will skip this section, because many of them will.
@@ -119,5 +118,6 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 * Find a seminal reference on a topic (e.g. IEEE).
 * Never cite a reference list you did not read or even set your eyes upon.
 * Use the latest versions / editions of standards and books. However, if you do not have it, don't cite it. If you are using another work to justify/motivate your work, ensure that it is still appropriate and that situations have not changed. (e.g., don't cite a work done in 1980 that simulations are hard to code.)
-* Be aware of the number/percentage of your references that come from "minor" venues (e.g. workshops) as compared to "major" venues (e.g. ICSE, major journals).
-* Be aware of of criticism that has arisen over previous work, especially if the authors of the original work have 
+* Be aware of the number/percentage of your references that come from "minor" venues (e.g. obscure workshops) as compared to "top tier" venues (e.g. ICSE, TSE). You should always cite papers with sound research that are most relevant to your topic, regardless of the source. That said, if you cannot easily justify why these are the best papers your reviewers (who are unlikely to actually read all of the papers you cite) will not be able to, either. Mostly citing obscure papers from obscure authors published through obscure venues may raise red flags, particularly if your area is well-established.
+* Be aware of of criticism that has arisen over previous work, especially if the authors of the original work have criticized their own paper
+
