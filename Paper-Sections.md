@@ -106,7 +106,7 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 
 
 ## Discussion/Conclusions and Future Work
-* Discussion may be a separate section from the Conclusion. In this case, the Conclusion is generally short (2-3 paragraphs at most).
+* Discussion may be a separate section from the Conclusion. In this case, the Conclusion is generally short (2-3 paragraphs).
 * The intro goes from a general problem to your specific research goal and hypotheses. The conclusion should go from specific to general.
 * Include your contributions, but this section should NOT simply be a word-for-word reiteration of the introduction.
 * Writing about the general problem should provide a convenient transition for future work.
