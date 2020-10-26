@@ -6,7 +6,7 @@ Shorter papers may omit some of these sections or combine them.
 If a section header is not in the required list, consider renaming it to be specific to the paper. That is "Developing a Test Plan" instead of "Methodology". Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
 
 
-Note: Some security papers, particularly papers that present a new tool, tend to use a slightly different format. A brief overview of this format is available on Dr. Enck's 705 page [here, under "Writing Your Paper"](https://people.engr.ncsu.edu/whenck/csc705/s17/projects.html). An example paper using this format would be [WHYPER: WHYPER: Towards Automating Risk Assessment
+Note: Some security papers, particularly papers that present a new tool, tend to use a slightly different format. A brief overview of this format is available on Dr. Enck's 705 page [here, under "Writing Your Paper"](https://people.engr.ncsu.edu/whenck/csc705/s17/projects.html). An example paper using this format would be [WHYPER: Towards Automating Risk Assessment
 of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_pandita.pdf). However, there are also security papers that follow the format below (e.g. [Redmiles et al](https://www.usenix.org/system/files/sec20-redmiles.pdf) is similar, although it splits up the methodology and results across multiple sections).
 
 
