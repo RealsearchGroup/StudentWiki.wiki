@@ -6,6 +6,7 @@
   * [General Principles](General-Principles)
   * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
 * [Working with LaTeX and Overleaf](Working-with-LaTeX-and-Overleaf)
+* [Useful References for Specific Types of Papers](Useful-References-for-Specific-Types-of-Papers)
 
 #### Posters & Presentations
   * [Poster Guidelines](Poster-Guidelines)
