@@ -106,7 +106,7 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 * Don't be defensive, just state the facts.
 * Consider the limitations as the disclaimer for your paper.
 * Consider the variety of types of validity. Empirical Study References provides an overview of these validity types in this paper "Guidelines for conducting and reporting case study research in software engineering".
-* Consider organizing this section as following: construct validity, conclusion validity, internal validity, and external validity. What content will go to each subsection can be based on the criteria mentioned in ['Experimentation in Software Engineering' (book)](https://catalog.lib.ncsu.edu/catalog/NCSU2701762).
+* Consider organizing this section as following: construct validity, conclusion validity, internal validity, and external validity. What content will go to each subsection can be based on the criteria mentioned in ['Experimentation in Software Engineering' (book)](https://catalog.lib.ncsu.edu/catalog/NCSU2701762), see chapter 8 - Planning.
 * Mention steps that you took to mitigate threats to validity (even if the mitigation seems to completely meets the threat). This shows that you have thought about the study design.
 
 
