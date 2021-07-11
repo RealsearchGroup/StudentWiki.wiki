@@ -8,4 +8,4 @@ For information about the IRB process, see the NCSU IRB site: [https://research.
 ## Writing
 If you are a Realsearch student, you should probably start at the [Realsearch Requirements for Structuring a Research Paper](Realsearch-Requirements-for-Structuring-a-Research-Paper) (here on this wiki)
 
-The NCSU Tutorial Center also has helpful information, including many grammar concepts outside the scope of this wiki: [https://asc.dasa.ncsu.edu/resources/writing-and-research-resources/](https://asc.dasa.ncsu.edu/resources/writing-and-research-resources/)
+The NCSU Tutorial Center also has helpful information, including grammar concepts outside the scope of this wiki: [https://asc.dasa.ncsu.edu/resources/writing-and-research-resources/](https://asc.dasa.ncsu.edu/resources/writing-and-research-resources/)
