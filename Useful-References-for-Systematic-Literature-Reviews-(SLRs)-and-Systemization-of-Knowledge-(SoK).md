@@ -1,4 +1,3 @@
-Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK):
 * List of SoK papers from IEEE Symposium on Security and Privacy [https://oaklandsok.github.io/](https://oaklandsok.github.io/)
   - Note1: This conference is sometimes referred to as "Oakland"
   - Note2: The IEEE S&P Symposium is NOT the same as the IEEE S&P Magazine 
