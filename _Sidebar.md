@@ -16,5 +16,5 @@
   * [Tag Clouds](Tag-Clouds)
 
 #### Papers Worth Sharing
- * [Useful References for Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK):](Useful-References-for-Specific-Types-of-Papers)
+ * [Useful References for Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](https://github.com/RealsearchGroup/StudentWiki/wiki/Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
   * [Vulnerability Exploitability](Exploitability-Papers)
