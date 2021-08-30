@@ -6,7 +6,7 @@
   * [General Principles](General-Principles)
   * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
 * [Working with LaTeX and Overleaf](Working-with-LaTeX-and-Overleaf)
-* [Useful References for Specific Types of Papers](Useful-References-for-Specific-Types-of-Papers)
+
 
 #### Posters & Presentations
   * [Poster Guidelines](Poster-Guidelines)
@@ -16,4 +16,5 @@
   * [Tag Clouds](Tag-Clouds)
 
 #### Papers Worth Sharing
+ * [Useful References for Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK):](Useful-References-for-Specific-Types-of-Papers)
   * [Vulnerability Exploitability](Exploitability-Papers)
