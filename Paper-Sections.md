@@ -3,7 +3,7 @@ All full-length (e.g. 10 page) page conference papers and journal papers should 
 [Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#backgroundrelated-work), [Methodology](#research-methodology), [Technical Approach, Evaluation, Results](#empirical-studytrialvalidation), [Limitations/Threats to Validity](#limitationsthreats-to-validity),  [Conclusions and Future Work](#discussionconclusions-and-future-work),  [Acknowledgements](#acknowledgements),  [References](#references)
 
 Shorter papers may omit some of these sections or combine them.
-If a section header is not in the required list, consider renaming it to be specific to the paper. That is "Developing a Test Plan" instead of "Methodology". Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
+If a section header is not in the required list, consider renaming it to be specific to the paper. Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
 
 
 Note: Some security papers, particularly papers that present a new tool, tend to use a slightly different format. A brief overview of this format is available on Dr. Enck's 705 page [here, under "Writing Your Paper"](https://people.engr.ncsu.edu/whenck/csc705/s17/projects.html). An example paper using this format would be [WHYPER: Towards Automating Risk Assessment
