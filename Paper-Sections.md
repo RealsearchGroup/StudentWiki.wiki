@@ -33,15 +33,15 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 
 
 ## Abstract
-An abstract is a brief but sharp summary of the whole paper. The flow of the abstract is:
+An abstract is a brief but sharp summary of the whole paper. An abstract will motivate the reader whether they should read your paper or not. The flow of the abstract is:
 Context -> Problem -> Goal -> Methodology -> Results -> Conclusion. 
 
 Include all of the following in 1-2 sentences for each, in the following order:
   * Motivation/problem statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
-  * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal] by [how to achieve goal]". The goal should be a bit above the halfway point.
+  * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". The goal should be a bit above the halfway point.
   * Proposed approach for "solving" the problem.
   * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
-  * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible).
+  * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible). Mention the main takeaway of your paper in the last two lines.
 
 
 Some additional guidelines:
@@ -54,9 +54,9 @@ Some additional guidelines:
 ## Introduction
 Include all of the following:
 * **Think about who your audience is** and write the paper (and this introduction!) to them.
-* Consider starting with a interesting/compelling/non-obvious statement that your audience would agree with. Problem statement (1 paragraph _maximum_). Try to tie to a real world challenge, possibly even a specific event. The problem statement would have references substantiating the need for the work. This paragraph may change to be aligned to the specific conference you are submitting to. Make the technical challenges explicit.
+* Consider starting with an interesting/compelling/non-obvious statement that your audience would agree with. Problem statement (1 paragraph _maximum_). Try to tie to a real-world challenge, possibly even a specific event. The problem statement would have references substantiating the need for the work. This paragraph may change to be aligned to the specific conference you are submitting to. Make the technical challenges explicit.
 * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To reduce defects that escape from the field . . . using singular value decomposition." Once you state your goal, make sure every time you express your goal you use the exact same wording, verbatim. _The goal template is "to aid [stakeholder]to [stakeholder's goal] by [how to achieve goal]"_
-* Proposed approach for "solving" the problem (2-3 paragraphs). Include high level research questions (as a bulleted list) to be solved. Consider these research questions in light of the goal-question-metric methodology. (See links for GQM references below in the Empirical study/trial/validation.) Tie the research questions to the problem statement.
+* Proposed approach for "solving" the problem (2-3 paragraphs). Include high-level research questions (as a bulleted list) to be solved. Consider these research questions in light of the goal-question-metric methodology. (See links for GQM references below in the Empirical study/trial/validation.) Tie the research questions to the problem statement.
 * The goal statement, research questions, and other items to be repeated verbatim can each be a macro in LaTex. [See example here](Working-with-LaTeX-and-Overleaf#macro-eg-for-a-goal-statement-research-question-etc) 
 * What you did to try out/validate your suggested approach (1 paragraph) including an overview of your evaluation methodology and criteria.
 * Provide the contribution of your paper. This is not a summary of your results but a higher level abstraction of the novel contribution of the work that you could have, in theory, written before you performed the actual work. Consider using a bulleted list.
