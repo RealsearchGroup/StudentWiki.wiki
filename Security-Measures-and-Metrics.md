@@ -11,6 +11,7 @@ Morrison, Patrick, David Moye, Rahul Pandita, and Laurie Williams. "Mapping the 
 [https://www.sciencedirect.com/science/article/pii/S095058491830096X](https://www.sciencedirect.com/science/article/pii/S095058491830096X) ([NCSU Proxy](https://proxying.lib.ncsu.edu/index.php?url=https://www.sciencedirect.com/science/article/pii/S095058491830096X))
 
 
+
 ***
 
 ### A Survey on Systems Security Metrics
@@ -18,5 +19,8 @@ Morrison, Patrick, David Moye, Rahul Pandita, and Laurie Williams. "Mapping the 
 Pendleton, Marcus, Richard Garcia-Lebron, Jin-Hee Cho, and Shouhuai Xu. "A survey on systems security metrics." _ACM Computing Surveys (CSUR)_ 49, no. 4 (2016): 1-35.
 #### Link: 
 [https://dl.acm.org/doi/abs/10.1145/3005714](https://dl.acm.org/doi/abs/10.1145/3005714) ([NCSU Proxy](https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/abs/10.1145/3005714))
+
+#### Note:
+SEE - methodology is not as rigorous as some, but good as a list of security metrics.
 
 ***
