@@ -41,3 +41,4 @@
 * Always remember you cannot write a scientific paper in the same manner you talk; because it is scientific writing, each word you write matters. (legacy: Akond Rahman)
 * Take content out that could make a reviewer easily reject your paper.
 * Have a **complete** draft to Dr. Williams a few days before your assigned reading group and especially before the conference deadline.
+* Consider (but don't obsess about) why a reviewer will reject a paper try to smooth out the concern. 
