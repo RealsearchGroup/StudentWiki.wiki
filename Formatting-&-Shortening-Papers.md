@@ -1,7 +1,7 @@
 # Formatting
 ## General
 * Formatting will be different for each publication, so find and follow the formatting guidelines.
-* If you cite an open source software system, include the seminal publication describing the software if available. Additionally, provide a footnote which points to a download URL.
+* If you cite an open-source software system, include the seminal publication describing the software if available. Additionally, provide a footnote that points to a download URL.
 * Avoid having one or two lines of a section appearing at the bottom of a column--just move the beginning of this section to the next column. A section/subsection header cannot appear at the end of a page or column. You'd need to move that to the next column/page.
 
 
@@ -18,5 +18,5 @@
 When you have exceeded the page limit start removing using these criteria
 * Remove things that are not critical to the paper.
 * Look for paragraphs that have one word on the last line and try to delete that word or some other word. Remove from sections that exceed the length guidelines (e.g. Intro is longer than 1 page and some, Related Work goes beyond page three, etc.).
-* Eliminate non-essential references.
-* Abbreviate in the references (e.g. FSE, TSE, "Proceedings" vs "Proc"), possibly drop location of the conference, don't include words like "18th Conference of ...".
+* Eliminate non-essential references (not as much of a concern if you have unlimited space for references).
+* Abbreviate in the references (e.g. FSE, TSE, "Proceedings" vs "Proc"), possibly drop location of the conference, don't include words like "18th Conference of ..." (not as much of a concern if you have unlimited space for references).
