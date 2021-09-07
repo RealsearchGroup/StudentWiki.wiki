@@ -1,11 +1,11 @@
 From The Realsearch Wiki
 
 ## Overview
-These pages contain a listing of the requirements for structuring a research paper that we have evolved in our group. The requirements provide information on what should be contained in the major sections of the paper and then some general principles. These requirements are aspects of a paper that are sure to get a comment from Dr. Williams or reading group if not followed properly. Also, following these requirements gives your paper a much higher chance of being accepted to a conference. Note that these pages don't necessarily conform to the requirements, because they are an artifact developed for students by students (with the help of Dr. Williams).
-Additionally - go and look at the papers published in the prior year so you can get a sense of the papers that are accepted at the venue -- whether the titles are catchy or serious, the structure of the paper, etc.
+These pages contain a listing of the requirements for structuring a research paper that we have evolved in our group. The requirements provide information on what should be contained in the major sections of the paper and then some general principles. These requirements are aspects of a paper that are sure to get a comment from Dr. Williams or a reading group if not followed properly. Also, following these requirements gives your paper a much higher chance of being accepted to a conference. Note that these pages don't necessarily conform to the requirements, because they are an artifact developed for students by students (with the help of Dr. Williams).
+Additionally - go and look at the papers published in the prior year at the venue, so you can get a sense of the papers that are accepted  -- whether the titles are catchy or serious, the structure of the paper, etc.
 
 
-**Include your research goal.** The goal template is "to aid [stakeholder] to [stakeholder's goal] by [how to achieve goal]"
+**Include your research goal.** The goal template is "to aid [stakeholder] to [stakeholder's goal/problem] by [a research approach]"
 
 ## Table of Contents
 >* [Paper Sections](Paper-Sections)
