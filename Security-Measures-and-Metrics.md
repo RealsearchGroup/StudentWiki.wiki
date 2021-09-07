@@ -21,6 +21,6 @@ Pendleton, Marcus, Richard Garcia-Lebron, Jin-Hee Cho, and Shouhuai Xu. "A surve
 [https://dl.acm.org/doi/abs/10.1145/3005714](https://dl.acm.org/doi/abs/10.1145/3005714) ([NCSU Proxy](https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/abs/10.1145/3005714))
 
 #### Note:
-SEE - methodology is not as rigorous as some, but good as a list of security metrics.
+(SEE) methodology is not as rigorous as some, but good as a list of security metrics.
 
 ***
