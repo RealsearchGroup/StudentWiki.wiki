@@ -15,6 +15,7 @@
   * [Tag Clouds](Tag-Clouds)
 
 #### Useful References
-  * [Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](https://github.com/RealsearchGroup/StudentWiki/wiki/Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
+  * [Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
+  * [Humans and Security](Humans-and-Security)
   * [Vulnerability Exploitability](Exploitability-Papers)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
