@@ -1,7 +1,7 @@
 * Strive for simplicity and clear presentation. If you are having a difficult time putting together a sentence to say something, then you're probably trying too hard.
 * Don't start sentences with "This is", "It is", "There are".
 * Do not use contractions or colloquialisms.
-* Include a space before citations. Use ~ in Latex to ensure it is a non-breaking space.
+* Include a space before citations. Use ~ in Latex to ensure it is a non-breaking space. For example, `This is a citation usage~\cite{somecitation}.`
 * Avoid the use of passive verbs (Microsoft Word will point these out to you.) Passive Voice ([https://writingcenter.unc.edu/handouts/passive-voice/](https://writingcenter.unc.edu/handouts/passive-voice/)) . The zombie test: If you can insert 'by zombies' after the verb, you have the passive voice. E.g. this study was performed {_by zombies_} in an iterative manner (legacy: Pat Morrison)
 * For general verb tense beyond passive voice (i.e. past vs present tense), be consistent within a section. Look at any possible venue-specific requirements and other papers submitted to the same venue for any additional guidance.
 * Be consistent in whether an entity is singular or plural (e.g. user vs users) within a sentence. This includes subject-verb agreement, i.e. the subject (e.g. she, the researchers) matches the verb (e.g. runs, run). See the [NCSU Tutorial Services Handout](https://tutorial.dasa.ncsu.edu/wp-content/uploads/sites/29/2018/01/Subject-Verb-Agreement.pdf) for more on Subject-Verb agreement
