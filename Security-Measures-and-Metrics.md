@@ -24,3 +24,12 @@ Pendleton, Marcus, Richard Garcia-Lebron, Jin-Hee Cho, and Shouhuai Xu. "A surve
 (SEE) methodology is not as rigorous as some, but good as a list of security metrics.
 
 ***
+
+### Respite for SMEs: A Systematic Review of Socio-Technical Cybersecurity Metrics
+#### Citation:
+van Haastrecht, Max, Bilge Yigit Ozkan, Matthieu Brinkhuis, and Marco Spruit. "Respite for SMEs: A Systematic Review of Socio-Technical Cybersecurity Metrics." Applied Sciences 11, no. 15 (2021): 6909.
+#### Link: 
+[https://www.mdpi.com/2076-3417/11/15/6909](https://www.mdpi.com/2076-3417/11/15/6909) (Should be open access)
+
+
+***
