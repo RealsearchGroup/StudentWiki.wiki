@@ -1,6 +1,4 @@
-* List of SoK papers from IEEE Symposium on Security and Privacy [https://oaklandsok.github.io/](https://oaklandsok.github.io/)
-  - Note1: This conference is sometimes referred to as "Oakland"
-  - Note2: The IEEE S&P Symposium is NOT the same as the IEEE S&P Magazine 
+# Guidelines
 * SLR best practices: Many works by Barbara Kitchenham and Pearl Brereton. The 2013 paper below provides an overview of the SLR process, based on the 2009 paper, the 2007 technical report is frequently cited, among others (NCSU Links Below).
   - [Kitchenham, Barbara, and Pearl Brereton. "A systematic review of systematic review process research in software engineering." Information and software technology 55, no. 12 (2013): 2049-2075.](https://ncsu.summon.serialssolutions.com/#!/search?bookMark=eNqNkM1KAzEUhYNUsK2-gYt5gRlvfmbS2QilqBUKIug6pJmbmtJmShItfXtTxqWg3NU9cM7hfBMy8r1HQm4pVBRoc7etnLextxUDyiuQFVC4IGM6k7xsgNUjMoa2hrKeifaKTGLcAlAJHMbkdV7EU0y418mZIuCXw2PR21_EQ-gNxpjfiDqYj8L5Inemow5YoN84jxic31yTS6t3EW_IKIVPnJL3x4e3xbJcvTw9L-arkgrKaMk1R1hbJttWC2Q67xC1bKSxAikyaBtpm44bi0BRG95JpBrXUjBtsK0Zn5JqyN3oHaq8v09Bm3wd7p3JfKzL-pyLelYLyCSmRAwGE_oYA1p1CG6vw0lRUGeMaqsGjOqMUYFUGWO23Q82zJsyiKCicegNdi6gSarr3V8BP72dTtq4hP_r_QYTjZGF)
   - [Kitchenham, Barbara, O. Pearl Brereton, David Budgen, Mark Turner, John Bailey, and Stephen Linkman. "Systematic literature reviews in software engineering–a systematic literature review." Information and software technology 51, no. 1 (2009): 7-15.](https://ncsu.summon.serialssolutions.com/#!/search?bookMark=eNqNkM1KAzEUhYNUsFbfwMW8wIw3M8kk2Qil-AcFFyq4CzG5U1LaGUlSS3e-g2_ok5hS1yp3d-A7h_udklE_9EjIBYWKAm0vl5Xvuzh0VQ0gK1AVgDoiYypFU7ZQ8xEZg-JQcsnUCTmNcQlABTQwJi-Pu5hwbZK3xconDCZtAhYB3z1uY-H7IvemrckZ9gvfIwbfL4qvj89iWsRf2DNy3JlVxHMySmGDE_J8c_00uyvnD7f3s-m8pIwJWlopWmqlYsAdhVfR1s42QlmhmprxTgqmaNsa1SC3nREOqeFMWdM1Sjkp6mZCqkPvwqxQZw1DCsbmc7j2NmvqfM6nDQdJW97KDLADYMMQY8BOvwW_NmGnKei9Tb3UB5t6b1OD0tlmxq4OGOaf8n9BR-uxt-h8QJu0G_xfBT-7ziRjs63_7X4DX8SUWg)
@@ -9,4 +7,16 @@
 * Grey Literature:
   - [Garousi, Vahid, Michael Felderer, and Mika V. Mäntylä. "Guidelines for including grey literature and conducting multivocal literature reviews in software engineering." _Information and Software Technology_ 106 (2019): 101-121.](https://proxying.lib.ncsu.edu/index.php?url=https://www.sciencedirect.com/science/article/pii/S0950584918301939)
 * Quality Assessment: References that may be useful in addition to the guidelines outlined in the Kitechenham papers and other sources above:
-  - [Zhou, You, He Zhang, Xin Huang, Song Yang, Muhammad Ali Babar, and Hao Tang. "Quality assessment of systematic reviews in software engineering: A tertiary study." _In Proceedings of the 19th international conference on evaluation and assessment in software engineering_, pp. 1-14. 2015.](https://dl.acm.org/doi/pdf/10.1145/2745802.2745815)[NCSU Link](https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/abs/10.1145/2745802.2745815)
+  - [Zhou, You, He Zhang, Xin Huang, Song Yang, Muhammad Ali Babar, and Hao Tang. "Quality assessment of systematic reviews in software engineering: A tertiary study." _In Proceedings of the 19th international conference on evaluation and assessment in software engineering_, pp. 1-14. 2015.](https://dl.acm.org/doi/pdf/10.1145/2745802.2745815)([NCSU Proxy])(https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/abs/10.1145/2745802.2745815)
+
+
+***
+
+# Examples
+
+* List of SoK papers from IEEE Symposium on Security and Privacy [https://oaklandsok.github.io/](https://oaklandsok.github.io/)
+  - Note1: This conference is sometimes referred to as "Oakland"
+  - Note2: The IEEE S&P Symposium is NOT the same as the IEEE S&P Magazine 
+
+* [Morrison, Patrick, David Moye, Rahul Pandita, and Laurie Williams. "Mapping the field of software life cycle security metrics." _Information and Software Technology_ 102 (2018): 146-159.](https://www.sciencedirect.com/science/article/pii/S095058491830096X)([NCSU Proxy])(https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/abs/10.1145/3005714)
+* [Carver, Jeffrey C., Morgan Burcham, Sedef Akinli Kocak, Ayse Bener, Michael Felderer, Matthias Gander, Jason King et al. "Establishing a baseline for measuring advancement in the science of security: an analysis of the 2015 IEEE security & privacy proceedings." _In Proceedings of the Symposium and Bootcamp on the Science of Security_, pp. 38-51. 2016.](https://dl.acm.org/doi/pdf/10.1145/2898375.2898380)([NCSU Proxy])(https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/pdf/10.1145/2898375.2898380)
