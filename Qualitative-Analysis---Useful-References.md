@@ -1,0 +1,4 @@
+If you are performing a literature review or survey, you may also want to check out the page on [Useful References for Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](https://github.com/RealsearchGroup/StudentWiki/wiki/Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
+
+
+[Cruzes, Daniela S., and Tore Dyba. "Recommended steps for thematic synthesis in software engineering." _In 2011 international symposium on empirical software engineering and measurement_, pp. 275-284. IEEE, 2011](https://ieeexplore.ieee.org/abstract/document/6092576) ([NCSU Proxy](https://proxying.lib.ncsu.edu/index.php?url=https://ieeexplore.ieee.org/abstract/document/6092576))
