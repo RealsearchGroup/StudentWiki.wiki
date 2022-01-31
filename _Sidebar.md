@@ -16,7 +16,7 @@
 
 #### Useful References
   * [Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
-  * [Qualitative Analysis](Qualitative-Analysis:-Useful-References)
+  * [Qualitative Analysis](Useful-References-for-Qualitative-Analysis)
   * [Humans and Security](Humans-and-Security)
   * [Vulnerability Exploitability](Exploitability-Papers)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
