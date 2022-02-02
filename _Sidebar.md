@@ -21,3 +21,4 @@
   * [Vulnerability Exploitability](Exploitability-Papers)
   * [Vulnerability Fixes and Patching](Vulnerability-Fixes-and-Patching)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
+  * [Automated Exploit Generation](Automated-Exploit-Generation)
