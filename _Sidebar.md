@@ -22,3 +22,4 @@
   * [Vulnerability Fixes and Patching](Vulnerability-Fixes-and-Patching)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
   * [Automated Exploit Generation](Automated-Exploit-Generation)
+  * [Study Participants (e.g. Recruiting)](https://github.com/RealsearchGroup/StudentWiki/wiki/Study-Participants)
