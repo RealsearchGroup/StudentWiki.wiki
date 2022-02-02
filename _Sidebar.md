@@ -19,4 +19,5 @@
   * [Qualitative Analysis](Useful-References-for-Qualitative-Analysis)
   * [Humans and Security](Humans-and-Security)
   * [Vulnerability Exploitability](Exploitability-Papers)
+  * [Vulnerability Fixes and Patching](Vulnerability-Fixes-and-Patching)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
