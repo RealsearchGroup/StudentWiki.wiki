@@ -23,3 +23,6 @@
   * [Vulnerability Fixes and Patching](Vulnerability-Fixes-and-Patching)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
   * [Automated Exploit Generation](Automated-Exploit-Generation)
+
+#### Other
+  * [Databases of Venues with Deadlines and Rankings](Venues,-Deadlines,-and-Rankings)
