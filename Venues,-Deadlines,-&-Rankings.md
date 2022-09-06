@@ -1,0 +1,9 @@
+## Databases with Deadlines:
+
+ConfSearch from ETH Zurich - [https://confsearch.ethz.ch/](https://confsearch.ethz.ch/)
+
+Security & Privacy Only - [https://sec-deadlines.github.io/](https://sec-deadlines.github.io/)
+
+## Rankings Databases:
+
+CORE (Conferences only as of 2022) - [https://www.core.edu.au/conference-portal](https://www.core.edu.au/conference-portal)
