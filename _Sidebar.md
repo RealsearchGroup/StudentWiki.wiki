@@ -15,7 +15,7 @@
   * [Tag Clouds](Tag-Clouds)
 
 #### Useful References
-  * [Definitions, Vocabulary](Definitions-and-Vocab)
+  * [Security Related Definitions](Security-Related-Definitions)
   * [Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
   * [Qualitative Analysis](Useful-References-for-Qualitative-Analysis)
   * [Humans and Security](Humans-and-Security)
