@@ -53,7 +53,7 @@ Some additional guidelines:
 
 ## Introduction
 Include all of the following:
-* **Think about who your audience is** and write the paper (and this introduction!) to them.
+* **Think about who your audience is** and write the paper (and this introduction!) to them. ICSE (a major Software Engineering conference) readers and reviewers will have slightly different background knowledge and common vocabulary and jargon than USENIX (a major Security conference) readers and reviewers, as will individuals who participate at the RSA Conference (a major industry conference).  
 * Consider starting with an interesting/compelling/non-obvious statement that your audience would agree with. 
 * Problem statement (1 paragraph _maximum_). Try to tie to a real-world challenge, possibly even a specific event. The problem statement would have references substantiating the need for the work. This paragraph may change to be aligned to the specific conference you are submitting to. Make the technical challenges explicit.
 * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To reduce defects that escape from the field . . . using singular value decomposition." Once you state your goal, make sure every time you express your goal you use the exact same wording, verbatim. _The goal template is "to aid [stakeholder] to [stakeholder's goal/problem] by [a research approach]"_
