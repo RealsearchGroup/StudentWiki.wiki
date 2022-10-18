@@ -83,7 +83,8 @@ Other suggestions:
 * Define your terms. Consider putting definitions in footnotes (but don't have too many footnotes).
 * Ensure your related work is current. While the introductory work may have been done 10-15+ years ago, be sure to also document what has been published in the last year or two.
 * You might consider putting the related work after the results if you don't need the related work to explain what you did and if you are not building upon other work. This may also be helpful if related work can be used to help explain your results in the discussion/conclusion.
-* You may consider splitting this into two sections, one called containing information necessary to understand the methodology, and a separate section for "Related Work" that is comparable to your paper, but not necessary to understand it. If the information in a section is crucial to understanding the paper, the section should not be labeled "Background". "Preliminaries" or another title would be better.
+* You may consider splitting Background or Related Work into two sections, one containing information necessary to understand the methodology, and a separate section for "Related Work" that is comparable to your paper, but not necessary to understand it.  If the information in a section is crucial to understanding the paper, the section should not be labeled "Background" or "Related Work". "Preliminaries" or another title would be better. 
+
 
 ## Ethical Considerations
 Ethical Considerations (e.g. IRB Approval, whether fair payments were made to subjects, vulnerability disclosure practices) should be highlighted. As of Fall 2019, Ethical Considerations are increasingly given their own section or subsection. Be a good person. Make a point of doing ethical research.
