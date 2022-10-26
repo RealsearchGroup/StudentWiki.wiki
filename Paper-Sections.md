@@ -65,7 +65,7 @@ Include all of the following:
 * Proposed approach for "solving" the problem (2-3 paragraphs). Include high-level research questions (as a bulleted list) to be solved. Consider these research questions in light of the goal-question-metric methodology. (See links for GQM references below in the Empirical study/trial/validation.) Tie the research questions to the problem statement.
 * The goal statement, research questions, and other items to be repeated verbatim can each be a macro in LaTex. [See example here](Working-with-LaTeX-and-Overleaf#macro-eg-for-a-goal-statement-research-question-etc) 
 * What you did to try out/validate your suggested approach (1 paragraph) including an overview of your evaluation methodology and criteria.
-* Provide the contribution of your paper. This is not a summary of your results but a higher-level abstraction of the novel contribution of the work that you could have, in theory, written before you performed the actual work. Consider using a bulleted list.
+* Provide the contribution of your paper. This is not a summary of your results but a higher-level abstraction of the novel contribution of the work that you could have, in theory, written before you performed the actual work. Consider using a bulleted list. Contributions should be written as nouns not verbs (i.e. objects not not actions). If you cannot rephrase the contribution in noun-form, it may not be the actual contribution.
 * Finish with a short paragraph on the remaining structure of the paper (e.g. "In Section 2, we provide . . ."). You can skip this short paragraph for a short (2-4 page) paper.
 
 Other suggestions:
