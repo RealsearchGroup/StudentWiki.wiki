@@ -42,3 +42,4 @@
 * Take content out that could make a reviewer easily reject your paper.
 * Have a **complete** draft to Dr. Williams a few days before your assigned reading group and especially before the conference deadline.
 * Consider (but don't obsess about) why a reviewer will reject a paper try to smooth out the concern. 
+* Check the artifact requirements early in the submission process, particularly regarding anonymization for double-blind reviews. E.g. would uploading the data to github and using a shortened URL in the paper fall within reasonable anonymization? or do you have to upload the data to a specific location where the source is better anonymized?
