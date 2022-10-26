@@ -42,4 +42,5 @@
 * Take content out that could make a reviewer easily reject your paper.
 * Have a **complete** draft to Dr. Williams a few days before your assigned reading group and especially before the conference deadline.
 * Consider (but don't obsess about) why a reviewer will reject a paper try to smooth out the concern. 
+* Many venues will be "double-blind" reviewed, which means that the the reviewers will (in theory) not know who the authors of the paper are. Your paper may be rejected if it does not follow the double-blind guidelines for a particular venue. E.g. refer to prior publications by the authors' names EVEN IF YOU ARE THE AUTHORS (e.g. "Williams et al performed an experiment" instead of "In prior work, we performed an experiment")
 * Check the artifact requirements early in the submission process, particularly regarding anonymization for double-blind reviews. E.g. would uploading the data to github and using a shortened URL in the paper fall within reasonable anonymization? or do you have to upload the data to a specific location where the source is better anonymized?
