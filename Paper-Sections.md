@@ -104,7 +104,7 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 
 ## Empirical study/trial/validation (Technical Approach, Evaluation, Results)
 * Specifically address goals/hypotheses/research questions from the introduction. Use a style that addresses the goals/hypotheses directly and systematically (e.g. each research question as a subsection of the methodology). The less you have to make your reader work, the better.
-* Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results.
+* Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results. Separating Results and Discussion can be more difficult than it sounds!
 * **A researcher should be able to reproduce the study once he or she has read the paper**. Some conferences have additional requirements for reproducibility. E.g. [FSE's Open Science policy](https://esec-fse19.ut.ee/calls/open-science-guidelines/) requires using an archival site such as [figshare](https://figshare.com/) or [zenodo](https://zenodo.org/)
 * If performing a survey or other study involving human participants, collect appropriate demographic data and include it in the Technical Approach, Evaluation, or similar to the extent possible while maintaining participants' privacy.
 
