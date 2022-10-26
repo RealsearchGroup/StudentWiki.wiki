@@ -96,7 +96,7 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 
 ## Research Methodology
 * Describe the methods you used, the research study environment, and the research subjects. Consider this as a cookbook for someone who is replicating what you did. Be as specific as possible given available space. Provide more information in a document such as a technical report if you have to provide too much information to enable replication.
-* You should _not_ provide any research results, observations, or description of what happened in your study in this section -- only the framework for carrying it out. There should be few (if any) numbers in your Methodology. Writing the methodology to avoid any mention of intermediate results such as the size of your dataset can be challenging, particularly for shorter papers.
+* You should _not_ provide any research results, observations, or description of what happened in your study in this section -- only the framework for carrying it out.
 * None of the aspects of your case study should be provided here. For example, if your case study was on Windows, this section should not mention Windows.
 * Per Runeson provides some good Empirical Study References.
 * As with the subsequent sections, this section should be organized based on your goals/hypotheses/research questions.
