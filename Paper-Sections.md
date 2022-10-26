@@ -96,13 +96,13 @@ Ethical Considerations (e.g. IRB Approval, whether fair payments were made to su
 
 ## Research Methodology
 * Describe the methods you used, the research study environment, and the research subjects. Consider this as a cookbook for someone who is replicating what you did. Be as specific as possible given available space. Provide more information in a document such as a technical report if you have to provide too much information to enable replication.
-* You should _not_ provide any research results, observations, or description of what happened in your study in this section -- only the framework for carrying it out.
+* You should _not_ provide any research results, observations, or description of what happened in your study in this section -- only the framework for carrying it out. There should be few (if any) numbers in your Methodology. Writing the methodology to avoid any mention of intermediate results such as the size of your dataset can be challenging, particularly for shorter papers.
 * None of the aspects of your case study should be provided here. For example, if your case study was on Windows, this section should not mention Windows.
 * Per Runeson provides some good Empirical Study References.
 * As with the subsequent sections, this section should be organized based on your goals/hypotheses/research questions.
+* How the Methodology, Technical Approach, Evaluation, and Results sections are organized may vary based on the goals of your study. For example, a short survey-based study may only have sections for Methodology, Technical Approach, and Results. For some papers "Study Design" may be used as a section or sub-section heading.
 
 ## Empirical study/trial/validation (Technical Approach, Evaluation, Results)
-* How the Methodology, Technical Approach, Evaluation, and Results sections are organized may vary based on the goals of your study. For example, a short survey-based study may only have sections for Methodology, Technical Approach, and Results. For some papers "Study Design" may be used as a section or sub-section heading.
 * Specifically address goals/hypotheses/research questions from the introduction. Use a style that addresses the goals/hypotheses directly and systematically (e.g. each research question as a subsection of the methodology). The less you have to make your reader work, the better.
 * Make the distinction between data and analysis clear. One section should cover the data (in a section called Results), and another section should discuss the analysis/discussion of the results.
 * **A researcher should be able to reproduce the study once he or she has read the paper**. Some conferences have additional requirements for reproducibility. E.g. [FSE's Open Science policy](https://esec-fse19.ut.ee/calls/open-science-guidelines/) requires using an archival site such as [figshare](https://figshare.com/) or [zenodo](https://zenodo.org/)
