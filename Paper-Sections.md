@@ -92,7 +92,7 @@ Other suggestions:
 
 
 ## Ethical Considerations
-Ethical Considerations (e.g. IRB Approval, whether fair payments were made to subjects, vulnerability disclosure practices) should be highlighted. As of Fall 2019, Ethical Considerations are increasingly given their own section or subsection. Be a good person. Make a point of doing ethical research.
+Ethical Considerations (e.g. IRB Approval, whether fair payments were made to subjects, vulnerability disclosure practices) should be highlighted. Ethical Considerations are increasingly given their own section or subsection. Be a good person. Make a point of doing ethical research.
 
 ## Research Methodology
 * Describe the methods you used, the research study environment, and the research subjects. Consider this as a cookbook for someone who is replicating what you did. Be as specific as possible given available space. Provide more information in a document such as a technical report if you have to provide too much information to enable replication.
