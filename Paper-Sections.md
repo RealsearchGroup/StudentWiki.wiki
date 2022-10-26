@@ -3,10 +3,9 @@ All full-length (e.g. 10 page) page conference papers and journal papers should 
 [Title](#Title), [Abstract](#Abstract), [Introduction](#Introduction), [Background/Related Work](#backgroundrelated-work), [Methodology](#research-methodology), [Technical Approach, Evaluation, Results](#empirical-studytrialvalidation), [Limitations/Threats to Validity](#limitationsthreats-to-validity),  [Conclusions and Future Work](#discussionconclusions-and-future-work),  [Acknowledgements](#acknowledgements),  [References](#references)
 
 Shorter papers may omit some of these sections or combine them.
-If a section header is not in the required list, consider renaming it to be specific to the paper. Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper.
+If a section header is not in the required list, consider renaming it to be specific to the paper. Self-documenting section headers allow the reader to more rapidly know what your method was as opposed to having to read the section entirely to understand your paper. 
 
-
-Note: Some security papers, particularly papers that present a new tool, tend to use a slightly different format. A brief overview of this format is available on Dr. Enck's 705 page [here, under "Writing Your Paper"](https://people.engr.ncsu.edu/whenck/csc705/s17/projects.html). An example paper using this format would be [WHYPER: Towards Automating Risk Assessment
+Some papers may include the Related Work immediately before the Discussion/Conclusions, near the end of the paper rather than near the beginning of the paper as shown below. Including Related Work later in the paper is more common in publications from Security venues, and is more common when there are no papers that are closely related. I.e. if your work builds on a large body of previous work, the related work section should be early in the paper. Additionally, some security papers, particularly papers that present a new tool, tend to use a slightly different format. A brief overview of this format is available on Dr. Enck's 705 page [here, under "Writing Your Paper"](https://people.engr.ncsu.edu/whenck/csc705/s17/projects.html). An example paper using this format would be [WHYPER: Towards Automating Risk Assessment
 of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_pandita.pdf). However, there are also security papers that follow the format below (e.g. [Ur et al](https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-ur.pdf) uses a structure similar to the structure below; [Redmiles et al](https://www.usenix.org/system/files/sec20-redmiles.pdf) is also similar, although it splits up the methodology and results across multiple sections).
 
 
@@ -25,10 +24,13 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 
 ## Title
 * Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract. 
-* Be specific. Use keywords that might attract the attention of the most qualified reviewers for your paper. E.g. "requirements engineering" (at ICSE, not RE) or "multi-agent systems" (at most of the venues we submit papers to).
+* Be specific. E.g. if your dependent variable in the study is "vulnerability count", use a phrase like "vulnerability count" or "number of vulnerabilities" instead of a broader phrase like "security outcomes". Specificity helps reviewers and readers in determining if this is a paper they can or should review / read.
+* Use specific keywords that someone searching for your paper in a database like IEEE Xplore or Google Scholar will use to find your paper in the future.
+* Use specific keywords that might attract the attention of the most qualified reviewers for your paper. These include the keywords that researchers in your area will search for, but may vary between venues. E.g. "requirements engineering" is a specific niche within a broader software engineering conference such as ICSE and may be useful for individuals searching for your paper in a database. However, and the Requirements Engineering (RE) conference, a keyword like "requirements engineering" will not be particularly helpful in attracting the attention of reviewers - all papers at RE are about "requirements engineering".
 * Look at your goal statement for inspiration/hints for the title.
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
+
 
 
 
