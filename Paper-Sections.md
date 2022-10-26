@@ -24,12 +24,13 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 
 ## Title
 * Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract. 
+* Look at your goal statement for inspiration/hints for the title.
 * Be specific. E.g. if your dependent variable in the study is "vulnerability count", use a phrase like "vulnerability count" or "number of vulnerabilities" instead of a broader phrase like "security outcomes". Specificity helps reviewers and readers in determining if this is a paper they can or should review / read.
 * Use specific keywords that someone searching for your paper in a database like IEEE Xplore or Google Scholar will use to find your paper in the future.
 * Use specific keywords that might attract the attention of the most qualified reviewers for your paper. These include the keywords that researchers in your area will search for, but may vary between venues. E.g. "requirements engineering" is a specific niche within a broader software engineering conference such as ICSE and may be useful for individuals searching for your paper in a database. However, and the Requirements Engineering (RE) conference, a keyword like "requirements engineering" will not be particularly helpful in attracting the attention of reviewers - all papers at RE are about "requirements engineering".
-* Look at your goal statement for inspiration/hints for the title.
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
+* Before submitting, check the venue's policy on pre-prints to determine if the title should be the same as a pre-print (e.g. to make it clear that the pre-print is yours and you aren't plagiarizing from another author), or whether the title should be different from any titles used on a pre-print (e.g. so that an anonymized submission can't be de-anonymized by searching for the title on arxiv).
 
 
 
