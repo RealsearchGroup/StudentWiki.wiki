@@ -18,6 +18,8 @@ This page has helpful guidance on different approaches to building a research po
 
 # General Guidance
 * Remember posters are a VISUAL medium. Pictures > words
+* The [NCSU Brand website](https://brand.ncsu.edu/) can be helpful for finding logos, color palettes, etc.
+
 # Printing
 ## Department Printer
 * As of May 2019, posters were best printed if they were in a png format with 300 ppi (pixels per inch) or higher
