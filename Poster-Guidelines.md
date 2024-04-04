@@ -24,6 +24,3 @@ This page has helpful guidance on different approaches to building a research po
 
 ## Printing at the Libraries
 * Both Hill and Hunt libraries have poster printers.
-
-# Helpful Links
-* The wonderful folks in CSC department's Senior Design Center have several [helpful tips for building posters](https://sdc.csc.ncsu.edu/coursepack/posters-and-pies/poster-design/).
