@@ -7,7 +7,7 @@ This page has helpful guidance on different approaches to building a research po
 ## Better Poster
 * Courtesy of Dr. Dominik Wermke and created by Dr. Mike Morrison the Better Poster approach is helpful for a variety of contexts. For more information, see the youtube video: [https://www.youtube.com/watch?v=SYk29tnxASs](https://www.youtube.com/watch?v=SYk29tnxASs)
 * Original Template: [https://osf.io/ef53g/](https://osf.io/ef53g/)
-* The Better Poster approach focuses on a simple, central visual that draws attention and provides a brief overview of your research.
+* The Better Poster approach focuses on a simple, central visual that draws attention and provides a brief overview.
 
 ## Quad Charts
 * Quad charts are most often used when presenting to industry or potential sponsors. 
