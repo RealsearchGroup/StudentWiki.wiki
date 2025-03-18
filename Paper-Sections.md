@@ -40,6 +40,7 @@ Context -> Problem -> Goal -> Methodology -> Results -> Conclusion.
 
 Include all of the following in 1-2 sentences for each, in the following order:
   * Motivation/problem statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
+  * Goal statement
   * Proposed approach for "solving" the problem.
   * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
   * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible). 
