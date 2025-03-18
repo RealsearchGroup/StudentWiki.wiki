@@ -30,8 +30,9 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 * Before submitting, check the venue's policy on pre-prints to determine if the title should be the same as a pre-print (e.g. to make it clear that the pre-print is yours and you aren't plagiarizing from another author), or whether the title should be different from any titles used on a pre-print (e.g. so that an anonymized submission can't be de-anonymized by searching for the title on arxiv).
 
 ## Goal Statement
-**Research goal statement** (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". The goal should be a bit above the halfway point.
-
+  * The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". 
+  * The goal should be a bit above the halfway point.
+  *  Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." 
 
 ## Abstract
 An abstract is a brief but sharp summary of the whole paper. An abstract will motivate the reader whether they should read your paper or not. The flow of the abstract is:
