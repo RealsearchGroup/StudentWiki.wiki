@@ -35,10 +35,8 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
   *  Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." 
 
 ## Abstract
-An abstract is a brief but sharp summary of the whole paper. An abstract will motivate the reader whether they should read your paper or not. The flow of the abstract is:
-Context -> Problem -> Goal -> Methodology -> Results -> Conclusion. 
-
-Include all of the following in 1-2 sentences for each, in the following order:
+An abstract is a brief but sharp summary of the whole paper. An abstract will motivate the reader whether they should read your paper or not. Include all of the following in 1-2 sentences for each, in the following order:
+ 
   * Motivation/problem statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
   * Goal statement
   * Proposed approach for "solving" the problem.
