@@ -30,9 +30,10 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 * Before submitting, check the venue's policy on pre-prints to determine if the title should be the same as a pre-print (e.g. to make it clear that the pre-print is yours and you aren't plagiarizing from another author), or whether the title should be different from any titles used on a pre-print (e.g. so that an anonymized submission can't be de-anonymized by searching for the title on arxiv).
 
 ## Goal Statement
-  * The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". 
+  * The template is "to aid [stakeholder] to [stakeholder's goal/problem] by [a research approach]". 
   * The goal should be a bit above the halfway point in the abstract. The goal statement should also be in the introduction. They should be the same (verbatim).
   * The goal statement should be independent to the rest of the paper/stand alone. Hence, you should be able to read it alone without the rest of the paper and get what your work is doing. Also, no abbreviations. 
+  * Writting your goal statement is very iterative.
   *  Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." 
 
 ## Abstract
