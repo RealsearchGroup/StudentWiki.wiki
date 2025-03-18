@@ -42,7 +42,7 @@ An abstract is a brief but sharp summary of the whole paper. An abstract will mo
   * Research approach for "solving" the problem.
   * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
   * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible). 
-  * Mention the main takeaway of your paper in the last two lines. E.g. if you make recommendations to stakeholders as a result of your findings, you can include some of the recommendations (or all of the recommendations, if you only have a few) at the end of the abstract.
+  * Mention the main takeaway of your paper in the last two lines. E.g. if you make recommendations to stakeholders as a result of your findings, you can include some of the recommendations (or all of the recommendations, if you only have a few) at the end of the abstract. Your takeaway is likely what other researchers might cite, so make it interesting and specific.
 
 
 Some additional guidelines:
@@ -50,7 +50,7 @@ Some additional guidelines:
   * Also, see Mary Shaw's "Writing Good Software Engineering Papers" for writing an abstract. [2] ([https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf](https://www.cs.cmu.edu/~Compose/shaw-icse03.pdf))
   * Watch the length of your abstract, usually around 200 words but look at the provided template for the conference or journal. In cases where the abstract is 50-100 words, prioritize including the goal, what you did, and the results.
   * Many people write the abstract last. It will generally write itself after the paper is done.
-  * The abstract should not include citations.
+  * The abstract does not include citations.
 
 
 ## Introduction
