@@ -27,6 +27,7 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 * Use specific keywords that might attract the attention of the most qualified reviewers for your paper. These include the keywords that researchers in your area will search for, but may vary between venues. E.g. "requirements engineering" is a specific niche within a broader software engineering conference such as ICSE and may be useful for individuals searching for your paper in a database. However, and the Requirements Engineering (RE) conference, a keyword like "requirements engineering" will not be particularly helpful in attracting the attention of reviewers - all papers at RE are about "requirements engineering".
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
+* One way of having a compelling title is to show the most important result `4.5M Fake Stars in GitHub` which will attract the reader to read the paper. [Christian's blog post on writing titles](https://ckaestne.medium.com/on-paper-titles-bad-ideas-rejected-ideas-and-final-titles-cf51b8a5be24).
 
 ## Goal Statement
   * The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". 
