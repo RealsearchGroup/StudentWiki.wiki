@@ -39,7 +39,7 @@ An abstract is a brief but sharp summary of the whole paper. An abstract will mo
  
   * Motivation/problem statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
   * Goal statement
-  * Proposed approach for "solving" the problem.
+  * Research approach for "solving" the problem.
   * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
   * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible). 
   * Mention the main takeaway of your paper in the last two lines. E.g. if you make recommendations to stakeholders as a result of your findings, you can include some of the recommendations (or all of the recommendations, if you only have a few) at the end of the abstract.
