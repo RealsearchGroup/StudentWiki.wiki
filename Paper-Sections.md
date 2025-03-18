@@ -20,20 +20,17 @@ Some papers may include the Related Work immediately before the Discussion/Concl
 of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_pandita.pdf). However, there are also security papers that follow the format below (e.g. [Ur et al](https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-ur.pdf) uses a structure similar to the structure below; [Redmiles et al.](https://www.usenix.org/system/files/sec20-redmiles.pdf) is also similar, although it splits up the methodology and results across multiple sections).
 
 ## Title
-* Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract. 
+* Your title should grab attention, but also communicate the subject of your paper. When you are presenting at a conference, people skim the titles and, if interested, look at the abstract.
+* Condider the most compelling results being part of your title.  
 * Look at your goal statement for inspiration/hints for the title.
-* Be specific. E.g. if your dependent variable in the study is "vulnerability count", use a phrase like "vulnerability count" or "number of vulnerabilities" instead of a broader phrase like "security outcomes". Specificity helps reviewers and readers in determining if this is a paper they can or should review / read.
 * Use specific keywords that someone searching for your paper in a database like IEEE Xplore or Google Scholar will use to find your paper in the future.
 * Use specific keywords that might attract the attention of the most qualified reviewers for your paper. These include the keywords that researchers in your area will search for, but may vary between venues. E.g. "requirements engineering" is a specific niche within a broader software engineering conference such as ICSE and may be useful for individuals searching for your paper in a database. However, and the Requirements Engineering (RE) conference, a keyword like "requirements engineering" will not be particularly helpful in attracting the attention of reviewers - all papers at RE are about "requirements engineering".
 * The best titles are short and sweet, but are informative and not contrived.
 * While you need to write a title early, it's likely you will finalize your title last.
-* Before submitting, check the venue's policy on pre-prints to determine if the title should be the same as a pre-print (e.g. to make it clear that the pre-print is yours and you aren't plagiarizing from another author), or whether the title should be different from any titles used on a pre-print (e.g. so that an anonymized submission can't be de-anonymized by searching for the title on arxiv).
 
 ## Goal Statement
-  * The template is "to aid [stakeholder] to [stakeholder's goal/problem] by [a research approach]". 
-  * The goal should be a bit above the halfway point in the abstract. The goal statement should also be in the introduction. They should be the same (verbatim).
-  * The goal statement should be independent to the rest of the paper/stand alone. Hence, you should be able to read it alone without the rest of the paper and get what your work is doing. Also, no abbreviations. 
-  * Writting your goal statement is very iterative.
+  * The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". 
+  * The goal should be a bit above the halfway point in the abstract. The goal statement should also be in the introduction.
   *  Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." 
 
 ## Abstract
