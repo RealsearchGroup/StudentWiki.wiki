@@ -29,7 +29,8 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 * While you need to write a title early, it's likely you will finalize your title last.
 * Before submitting, check the venue's policy on pre-prints to determine if the title should be the same as a pre-print (e.g. to make it clear that the pre-print is yours and you aren't plagiarizing from another author), or whether the title should be different from any titles used on a pre-print (e.g. so that an anonymized submission can't be de-anonymized by searching for the title on arxiv).
 
-
+## Goal Statement
+**Research goal statement** (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". The goal should be a bit above the halfway point.
 
 
 ## Abstract
@@ -38,7 +39,6 @@ Context -> Problem -> Goal -> Methodology -> Results -> Conclusion.
 
 Include all of the following in 1-2 sentences for each, in the following order:
   * Motivation/problem statement, also establishing the scope of the paper. Consider the first sentence being a motivation statement and the second sentence being a problem statement.
-  * Research goal (in italics). Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". The goal should be a bit above the halfway point.
   * Proposed approach for "solving" the problem.
   * What you did to try out/validate your suggested approach. Be specific on the evaluation method (e.g. statistical, case study, qualitative analysis) and numbers (e.g. 25 subjects, 15,000 lines of code).
   * The findings of your trial/validation. If possible, provide numbers and specifics (versus other techniques if possible). 
