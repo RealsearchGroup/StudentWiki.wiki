@@ -31,7 +31,7 @@ of Mobile Applications](https://www.usenix.org/system/files/conference/usenixsec
 
 ## Goal Statement
   * The template is "to aid [stakeholder]to [stakeholder's goal/problem] by [a research approach]". 
-  * The goal should be a bit above the halfway point.
+  * The goal should be a bit above the halfway point in the abstract. The goal statement should also be in the introduction.
   *  Make sure your goal provides value to someone other than yourself and has practical relevance and value (preferably to the software industry) beyond an academic exercise. For example, rather than your goal being "To use singular value decomposition to . . ." the goal should be "To aid system designers reduce defects that escape to the field using singular value decomposition." 
 
 ## Abstract
