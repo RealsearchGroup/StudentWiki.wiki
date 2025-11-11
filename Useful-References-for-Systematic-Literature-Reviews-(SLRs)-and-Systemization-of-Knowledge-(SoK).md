@@ -8,6 +8,8 @@
   - [Garousi, Vahid, Michael Felderer, and Mika V. Mäntylä. "Guidelines for including grey literature and conducting multivocal literature reviews in software engineering." _Information and Software Technology_ 106 (2019): 101-121.](https://proxying.lib.ncsu.edu/index.php?url=https://www.sciencedirect.com/science/article/pii/S0950584918301939)
 * Quality Assessment: References that may be useful in addition to the guidelines outlined in the Kitechenham papers and other sources above:
   - [Zhou, You, He Zhang, Xin Huang, Song Yang, Muhammad Ali Babar, and Hao Tang. "Quality assessment of systematic reviews in software engineering: A tertiary study." _In Proceedings of the 19th international conference on evaluation and assessment in software engineering_, pp. 1-14. 2015.](https://dl.acm.org/doi/pdf/10.1145/2745802.2745815)([NCSU Proxy](https://proxying.lib.ncsu.edu/index.php?url=https://dl.acm.org/doi/abs/10.1145/2745802.2745815))
+* Types of literature review: Research has also discussed the different types of literature review methods/secondary research.
+  - [Ralph, Paul, and Sebastian Baltes. "Paving the way for mature secondary research: the seven types of literature review." _In Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering_](https://dl.acm.org/doi/abs/10.1145/3540250.3560877)
 
 
 ***
