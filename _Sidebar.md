@@ -15,6 +15,7 @@
   * [Tag Clouds](Tag-Clouds)
 
 #### Useful References
+  * [Empirical Software Engineering](Empirical-Software-Engineering)
   * [Security Related Definitions](Security-Related-Definitions)
   * [Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
   * [Qualitative Analysis](Useful-References-for-Qualitative-Analysis)
@@ -24,7 +25,6 @@
   * [Vulnerability Fixes and Patching](Vulnerability-Fixes-and-Patching)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
   * [Automated Exploit Generation](Automated-Exploit-Generation)
-  * [Misc. Empirical Software Engineering](Misc.-Empirical-Software-Engineering)
 
 #### Other
   * [Databases of Venues with Deadlines and Rankings](Venues,-Deadlines,-and-Rankings)
