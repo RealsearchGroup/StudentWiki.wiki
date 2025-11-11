@@ -10,6 +10,7 @@
 #### Posters & Presentations
   * [Poster Guidelines](Poster-Guidelines)
   * [Slide Templates, etc](Slide-templates-and-other-stuff)
+  * [Visualizations](Visualizations)
 
 #### Tools 
   * [Tag Clouds](Tag-Clouds)
