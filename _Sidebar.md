@@ -6,11 +6,11 @@
   * [General Principles](General-Principles)
   * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
 * [Working with LaTeX and Overleaf](Working-with-LaTeX-and-Overleaf)
+* [Visualizations](Visualizations)
 
-#### Posters & Presentations
+#### Presenting
   * [Poster Guidelines](Poster-Guidelines)
-  * [Slide Templates, etc](Slide-templates-and-other-stuff)
-  * [Visualizations](Visualizations)
+  * [Slide Templates](Slide-templates-and-other-stuff)
 
 #### Tools 
   * [Tag Clouds](Tag-Clouds)
