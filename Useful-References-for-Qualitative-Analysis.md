@@ -1,12 +1,19 @@
 If you are performing a literature review or survey, you may also want to check out the page on [Useful References for Systematic Literature Reviews (SLRs) and Systemization of Knowledge (SoK)](https://github.com/RealsearchGroup/StudentWiki/wiki/Useful-References-for-Systematic-Literature-Reviews-(SLRs)-and-Systemization-of-Knowledge-(SoK))
 
-### Recommended steps for thematic synthesis in software engineering
+# Guidelines
 
-#### Link:
-[https://ieeexplore.ieee.org/abstract/document/6092576](https://ieeexplore.ieee.org/abstract/document/6092576) ([NCSU Proxy](https://proxying.lib.ncsu.edu/index.php?url=https://ieeexplore.ieee.org/abstract/document/6092576))
+* **Qualitative analysis methods:** While analyzing qualitative data, different methods exist. Depending on your data and epistemological stances, different methods can be applied. The 2018 paper below provides an overview of methods used in Software Engineering research and challenges faced by authors:
+  - [Huang, Xin, He Zhang, Xin Zhou, Muhammad Ali Babar, and Song Yang. "Synthesizing qualitative research in software engineering: A critical review." _In Proceedings of the 40th International Conference on Software Engineering_, pp. 1207-1218. 2018.](https://dl.acm.org/doi/abs/10.1145/3180155.3180235)
+* **Standards:** Standards exist for different qualitative analysis methods. Some standards have also been developed specifically for software engineering research. Below are some notable (and not extensive) examples:
+  - Thematic analysis: [Cruzes, Daniela S., and Tore Dyba. "Recommended steps for thematic synthesis in software engineering." _In 2011 International Symposium on Empirical Software Engineering and Measurement_, pp. 275-284. IEEE, 2011](https://ieeexplore.ieee.org/abstract/document/6092576) *Notes*: SEE: Explains distinction between the "Inductive or Grounded Theory Approach" and the "Deductive or A Priori Approach", as well as integrated approaches which combine the two
+* **Multi-coders:** When analyzing qualitative data, due to subjectivity, multiple coders tend to be used. Researchers have discussed methods for unifying codes and presenting results. Below are some relevant works:
+   - Reliability vs agreement: [Lombard, Matthew, Jennifer Snyder‐Duch, and Cheryl Campanella Bracken. "Content analysis in mass communication: Assessment and reporting of intercoder reliability." _Human communication research_ 28, no. 4 (2002): 587-604.](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-2958.2002.tb00826.x) 
+   - Reliability and what to report: [McDonald, Nora, Sarita Schoenebeck, and Andrea Forte. "Reliability and inter-rater reliability in qualitative research: Norms and guidelines for CSCW and HCI practice." Proceedings of the ACM on human-computer interaction 3, no. CSCW (2019): 1-23.](https://dl.acm.org/doi/pdf/10.1145/3359174)
+* **Saturation:** As qualitative analysis is costly (requires humans still), not all data can be analyzed compared to what typically can be done in quantitative research. Hence, saturation (i.e., the extent to which we are learning from new qualitative data) is important to report, as analyzing more data will likely not substantially alter the results. Below are some relevant studies that discuss saturation: 
+   - [Hennink, Monique M., Bonnie N. Kaiser, and Vincent C. Marconi. "Code saturation versus meaning saturation: how many interviews are enough?." Qualitative health research 27, no. 4 (2017): 591-608.](https://journals.sagepub.com/doi/pdf/10.1177/1049732316665344)
 
-#### Citation:
-Cruzes, Daniela S., and Tore Dyba. "Recommended steps for thematic synthesis in software engineering." _In 2011 international symposium on empirical software engineering and measurement_, pp. 275-284. IEEE, 2011
+# Examples
 
-#### Note(s):
-SEE: Explains distinction between the "Inductive or Grounded Theory Approach" and the "Deductive or A Priori Approach", as well as integrated approaches which combine the two
+- [Basak, Setu Kumar, Lorenzo Neil, Bradley Reaves, and Laurie Williams. "What challenges do developers face about checked-in secrets in software artifacts?." In 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE), pp. 1635-1647. IEEE, 2023.](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10172600)
+- [Miller, Courtney, Christian Kästner, and Bogdan Vasilescu. “We Feel Like We’re Winging It:” A Study on Navigating Open-Source Dependency Abandonment." In Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering, pp. 1281-1293. 2023.](https://dl.acm.org/doi/pdf/10.1145/3611643.3616293)
+- [Wermke, Dominik, Noah Wöhler, Jan H. Klemmer, Marcel Fourné, Yasemin Acar, and Sascha Fahl. "Committed to trust: A qualitative study on security & trust in open source software projects." In 2022 IEEE symposium on Security and Privacy (SP), pp. 1880-1896. IEEE, 2022.](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9833686)
