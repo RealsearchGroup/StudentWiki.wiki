@@ -11,6 +11,7 @@ Tools to generate visualizations.
 * Browser based tools include: [excalidraw](https://excalidraw.com/) (recommended only for presentations), [draw.io](https://app.diagrams.net/).
 * Mac also has Omnigraffle.
 * Vector graphic software can also be used, such as [Inkscape](https://inkscape.org/) or [Adobe Illustrator](https://www.adobe.com/products/illustrator.html). *Note:* There is a learning curve to these.
+* For presenting code on slides, you can use [Carbon](https://carbon.now.sh/).
 
 
 # Misc tools
