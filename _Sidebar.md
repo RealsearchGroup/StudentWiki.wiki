@@ -6,11 +6,6 @@
   * [General Principles](General-Principles)
   * [Formatting & Shortening Papers](Formatting-&-Shortening-Papers)
 * [Working with LaTeX and Overleaf](Working-with-LaTeX-and-Overleaf)
-* [Visualizations](Visualizations)
-
-#### Presenting
-  * [Poster Guidelines](Poster-Guidelines)
-  * [Slide Templates](Slide-templates-and-other-stuff)
 
 #### Tools 
   * [Tag Clouds](Tag-Clouds)
@@ -26,6 +21,3 @@
   * [Vulnerability Fixes and Patching](Vulnerability-Fixes-and-Patching)
   * [Security Measures and Metrics](Security-Measures-and-Metrics)
   * [Automated Exploit Generation](Automated-Exploit-Generation)
-
-#### Other
-  * [Databases of Venues with Deadlines and Rankings](Venues,-Deadlines,-and-Rankings)
