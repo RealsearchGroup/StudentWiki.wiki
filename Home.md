@@ -2,6 +2,8 @@ Welcome to the Student Wiki!
 
 Current pages are listed on the right. A few useful (mostly external) links are below
 
+More information is also available in the [WSPR Wiki](https://github.com/ncstate-csc/wspr-wiki/wiki).
+
 ## Writing
 If you are a Realsearch student, you should probably start at the [Realsearch Requirements for Structuring a Research Paper](Realsearch-Requirements-for-Structuring-a-Research-Paper) (here on this wiki).
 
